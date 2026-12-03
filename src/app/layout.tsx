@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Asterdev",
     images: [
       {
-        url: "https://asterdev.vercel.app/me.png",
+        url: "https://asterdev.vercel.app/og.png",
         width: 1200,
         height: 630,
         alt: "Preview image",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Aster Dev",
     description: "Portfolio Website | Supratim Chakraborty",
-    images: ["https://asterdev.vercel.app/me.png"],
+    images: ["https://asterdev.vercel.app/og.png"],
   },
   alternates: { types: { "application/rss+xml": "/feed" } },
 };

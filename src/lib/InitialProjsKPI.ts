@@ -247,6 +247,17 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     isFavorite: true
   },
   {
+    id: 'inside-nano-vllm',
+    title: 'Inside a nano-vLLM',
+    url: 'https://junupark.xyz/mlsys-notes/notes-inference-engine-inside-nano-vllm.html',
+    category: 'docs',
+    authorOrSource: 'Junu Park',
+    notes: 'Dissect nano-vLLM at the code level to understand how a modern LLM inference engine is constructed from the ground up.',
+    tags: ['DeepSeek', 'DeepGEMM', 'FlashMLA', 'Hopper'],
+    dateAdded: '2026-04-12',
+    isFavorite: true
+  },
+  {
     id: 'res-kernelbench',
     title: 'ScalingIntelligence/KernelBench Evaluation Suite',
     url: 'https://github.com/ScalingIntelligence/KernelBench',
@@ -305,6 +316,17 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     id: 'res-sglang-repo',
     title: 'SGLang: Fast Serving Framework with RadixAttention',
     url: 'https://github.com/sgl-project/sglang',
+    category: 'repo',
+    authorOrSource: 'Lianmin Zheng et al.',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-03-12',
+    isFavorite: true
+  },
+  {
+    id: 'zero-to-sglang',
+    title: 'Mini SGLang by hand',
+    url: 'https://datawhalechina.github.io/zero-to-sglang/eng/',
     category: 'repo',
     authorOrSource: 'Lianmin Zheng et al.',
     notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
