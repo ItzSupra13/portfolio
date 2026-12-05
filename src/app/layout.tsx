@@ -15,6 +15,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const OG_IMAGE_URL = "https://asterdev.vercel.app/og.png?v=2";
+
 export const metadata: Metadata = {
   title: "Aster Dev",
   description: "Portfolio Website | Aster Dev | Supratim Chakraborty",
@@ -25,7 +27,7 @@ export const metadata: Metadata = {
     siteName: "Asterdev",
     images: [
       {
-        url: "https://asterdev.vercel.app/og.png",
+        url: OG_IMAGE_URL,
         width: 1200,
         height: 630,
         alt: "Preview image",
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Aster Dev",
     description: "Portfolio Website | Supratim Chakraborty",
-    images: ["https://asterdev.vercel.app/og.png"],
+    images: [OG_IMAGE_URL],
   },
   alternates: { types: { "application/rss+xml": "/feed" } },
 };

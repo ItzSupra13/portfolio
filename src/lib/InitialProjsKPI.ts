@@ -2,7 +2,7 @@ import { TargetProject, LearningResource } from '../types/journal';
 
 export const INITIAL_TARGET_PROJECTS: TargetProject[] = [
   {
-    id: 'proj-gemm-ladder',
+    id: 'proj-gemm-optimization',
     order: 1,
     title: 'Making Matrix Multiplication go BRRR with CUDA',
     description: 'Progression from naive global memory matmul to trying to beat CUBLAS. Document % of cuBLAS achieved at each milestone on a single GPU.',
@@ -46,14 +46,14 @@ export const INITIAL_TARGET_PROJECTS: TargetProject[] = [
     repoUrl: ''
   },
   {
-    id: 'proj-cutlass-cute',
+    id: 'proj-ns-gpu',
     order: 5,
-    title: 'CUTLASS CuTe Layout Algebra Extension & DeepGEMM Analysis',
-    description: 'Work through NVIDIA CUTLASS 3.x examples, manipulate CuTe Layout algebra (Shape, Stride, Coshape), modify tile sizes and epilogue operations. Dissect DeepSeek\'s DeepGEMM (~300 lines) and analyze why smart TMA scheduling beats large monolithic libraries.',
+    title: 'A tiny Navier Stokes library (tinyNS)',
+    description: 'Build a tiny version of a typical Navier Stokes equation solver found in applications like OpenFOAM using SIMPLE Algorithm as the base, and optimize the combute bound work with GPU Kernels',
     status: 'wishlist',
     targetTimeline: 'Weeks 14–17 (Phase 3)',
-    techStack: ['CUTLASS 3.x', 'CuTe DSL', 'C++ Templates', 'DeepSeek DeepGEMM', 'Hopper TMA'],
-    notes: 'Modify a CUTLASS GEMM example tile layout and write a technical breakdown of DeepGEMM\'s unrolled scheduling advantages.',
+    techStack: ['Navier Stokes', 'SIMPLE', 'C++ Templates', 'CFD', 'Modal'],
+    notes: 'NS-solver from ground up while keeping specific environments (ex. open lid) and verify speedup with bare algorithm and closest OpenFOAM solver',
     repoUrl: ''
   },
   {

@@ -1,4 +1,4 @@
 - make Send "message" only visible on laptop view
 - Add very tiny glassy blur at the bottom
-- change metadata image of asterdev - make it better and more sleek ig using claude by giving hero and about (and footer and right clicker maybe) like
+- https://www.opengraph.to/u/asterdev.vercel.app - fix og image issues
 - add doom to be playable without leaving my site
