@@ -13,6 +13,14 @@ const writings: {
   color: string;
   status: Status;
 }[] = [
+    // {
+  //     date: "01/12/26",
+  //     title: "What makes nobel price winners, nobel prize winners - a case study",
+  //     readTime: "18 m",
+  //     slug: "fab",
+  //     color: "#7fee64",
+  //     status: "in progress",
+  //   },
   // {
   //     date: "01/12/26",
   //     title: "How a GPU chip is fabricated or some shi",
@@ -21,17 +29,17 @@ const writings: {
   //     color: "#7fee64",
   //     status: "in progress",
   //   },
-  // {
-  //     date: "01/12/26",
-  //     title: "LLMs explained like LEGOs",
-  //     readTime: "18 m",
-  //     slug: "lego-transformer",
-  //     color: "#7fee64",
-  //     status: "in progress",
-  //   },
+  {
+      date: "15/01/26",
+      title: "LLMs Unabstracted",
+      readTime: "18 m",
+      slug: "",
+      color: "#fb923c",
+      status: "in progress",
+    },
     {
       date: "23/11/26",
-      title: "Optimizing GEMM on GPU to near-SOTA with CUDA",
+      title: "Optimizing MatMul to near-SOTA with CUDA",
       readTime: "42 m",
       slug: "gemm-optimization",
       color: "#7fee64",
@@ -67,7 +75,7 @@ export default function Writing() {
           <div className="divide-y divide-white/5 overflow-hidden">
             {writings.map((item) => (
               <Link
-                href={`/blog/${item.slug}`}
+                href={item.slug ?? `/blog/${item.slug}`}
                 key={item.slug}
                 style={
                   {

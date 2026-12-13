@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 export const ProjectsSection: React.FC = () => {
-  const { projects, addProject, deleteProject, toggleProjectStatus } = useJournal();
+  const { projects, addProject, toggleProjectStatus } = useJournal();
   const [isAdding, setIsAdding] = useState(false);
 
   // New project form state
@@ -127,14 +127,7 @@ export const ProjectsSection: React.FC = () => {
                         ({proj.targetTimeline})
                       </span>
                     )}
-                    <span className="font-mono text-[10px] text-muted-foreground uppercase tracking-wider">
-                      · {getStatusLabel(proj.status)}
-                    </span>
                   </div>
-
-                  <p className="text-xs text-muted-foreground font-light leading-relaxed">
-                    {proj.description}
-                  </p>
 
                   {/* Tech Stack Unboxed & Key Note */}
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-1 pt-0.5 text-[11px] font-mono text-muted-foreground">
@@ -169,14 +162,6 @@ export const ProjectsSection: React.FC = () => {
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 )}
-                <button
-                  type="button"
-                  onClick={() => deleteProject(proj.id)}
-                  className="p-1.5 rounded-lg text-muted-foreground hover:text-destructive transition-colors cursor-pointer"
-                  title="Remove project"
-                >
-                  <Trash2 className="w-3.5 h-3.5" />
-                </button>
               </div>
             </div>
           );

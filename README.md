@@ -2,3 +2,8 @@
 - Add very tiny glassy blur at the bottom
 - https://www.opengraph.to/u/asterdev.vercel.app - fix og image issues
 - add doom to be playable without leaving my site
+- add a smooth and beautiful cursor
+- add a smooth popup card on writing when hovering
+- add kohsa
+- hover effect on post card name
+- activate postcard when done

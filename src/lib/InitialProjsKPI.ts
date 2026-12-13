@@ -21,7 +21,7 @@ export const INITIAL_TARGET_PROJECTS: TargetProject[] = [
     targetTimeline: 'Weeks 3–5 (Phase 1)',
     techStack: ['CUDA C++', 'Shared Memory Banks', 'Memory Coalescing', 'Nsight Systems'],
     notes: 'Eliminate all 32-way bank conflicts during column store phase by padding `__shared__ float tile[TILE_DIM][TILE_DIM + 1]`. Achieves near peak HBM bandwidth.',
-    repoUrl: 'https://github.com/username/cuda-transpose-benchmark'
+    repoUrl: ''
   },
   {
     id: 'proj-triton-fused',
@@ -362,8 +362,8 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     url: 'https://mechinterp.neuralavb.com/',
     category: 'docs',
     authorOrSource: 'AVB',
-    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
-    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    notes: 'A plain-language guide to mechanistic interpretability: the science of reverse-engineering neural networks',
+    tags: ['Saliency Maps', 'Sparse Autoencoders', 'Activity Patching', 'Phase 5'],
     dateAdded: '2026-11-13',
     isFavorite: true
   },
