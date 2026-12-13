@@ -15,6 +15,11 @@ type AnnotationAction =
   | "crossed-off"
   | "bracket";
 
+type PaddingValue =
+  | number
+  | [number, number]
+  | [number, number, number, number];
+
 interface HighlighterProps {
   children: React.ReactNode;
   action?: AnnotationAction;
@@ -22,7 +27,9 @@ interface HighlighterProps {
   strokeWidth?: number;
   animationDuration?: number;
   iterations?: number;
-  padding?: number;
+  padding?: PaddingValue;
+  paddingX?: number;
+  paddingY?: number;
   multiline?: boolean;
   isView?: boolean;
 }
@@ -35,6 +42,8 @@ export function Highlighter({
   animationDuration = 600,
   iterations = 2,
   padding = 2,
+  paddingX,
+  paddingY,
   multiline = true,
   isView = false,
 }: HighlighterProps) {
@@ -49,6 +58,19 @@ export function Highlighter({
   // If isView is false, always show. If isView is true, wait for inView
   const shouldShow = !isView || isInView;
 
+  // Normalize padding into [top, right, bottom, left], letting paddingX/Y override
+  const basePadding: [number, number, number, number] =
+    typeof padding === "number"
+      ? [padding, padding, padding, padding]
+      : padding.length === 2
+        ? [padding[0], padding[1], padding[0], padding[1]]
+        : padding;
+
+  const paddingTop = paddingY ?? basePadding[0];
+  const paddingRight = paddingX ?? basePadding[1];
+  const paddingBottom = paddingY ?? basePadding[2];
+  const paddingLeft = paddingX ?? basePadding[3];
+
   useEffect(() => {
     if (!shouldShow) return;
 
@@ -61,14 +83,19 @@ export function Highlighter({
       strokeWidth,
       animationDuration,
       iterations,
-      padding,
+      padding: [paddingTop, paddingRight, paddingBottom, paddingLeft] as [
+        number,
+        number,
+        number,
+        number,
+      ],
       multiline,
     };
 
     const annotation = annotate(element, annotationConfig);
 
     annotationRef.current = annotation;
-    annotationRef.current.show();
+    annotation.show();
 
     const resizeObserver = new ResizeObserver(() => {
       annotation.hide();
@@ -79,12 +106,23 @@ export function Highlighter({
     resizeObserver.observe(document.body);
 
     return () => {
-      if (element) {
-        annotate(element, { type: action }).remove();
-        resizeObserver.disconnect();
-      }
+      annotation.remove();
+      annotationRef.current = null;
+      resizeObserver.disconnect();
     };
-  }, [shouldShow, action, color, strokeWidth, animationDuration, iterations, padding, multiline]);
+  }, [
+    shouldShow,
+    action,
+    color,
+    strokeWidth,
+    animationDuration,
+    iterations,
+    paddingTop,
+    paddingRight,
+    paddingBottom,
+    paddingLeft,
+    multiline,
+  ]);
 
   return (
     <span ref={elementRef} className="relative inline-block bg-transparent">

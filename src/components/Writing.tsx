@@ -75,7 +75,7 @@ export default function Writing() {
           <div className="divide-y divide-white/5 overflow-hidden">
             {writings.map((item) => (
               <Link
-                href={item.slug ?? `/blog/${item.slug}`}
+                href={`/blog/${item.slug}`}
                 key={item.slug}
                 style={
                   {
