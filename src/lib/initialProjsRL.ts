@@ -135,5 +135,31 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     tags: ['RLVR', 'Reasoning', 'GRPO', 'Frontiers'],
     dateAdded: '2026-03-06',
     isFavorite: true
-  }
+  },
+  {
+    id: 'rl-post-training',
+    title: 'RL Post Training',
+    url: 'https://0xsero.github.io/home-rl-wiki/wiki/learning-path',
+    category: 'docs',
+    authorOrSource: '',
+    notes: 'Pure RL (RLVR / GRPO) driving reasoning and test-time compute scaling without supervised warmup.',
+    tags: ['RLVR', 'Reasoning', 'GRPO', 'Frontiers'],
+    dateAdded: '2026-03-06',
+    isFavorite: true
+  },
+  {
+    id: 'RoboL',
+    title: 'Robot Learning',
+    url: 'https://cvg.ethz.ch/lectures/Robot-Learning/',
+    category: 'repo',
+    authorOrSource: 'ETH Zurich',
+    notes: 'A comprehensive introduction to modern robot learning.',
+    tags: ['VLA', 'perception', 'Imitation Learning'],
+    dateAdded: '2026-03-05',
+    isFavorite: true
+  },
 ];
+
+//https://porabook.com/
+//https://manipulation.csail.mit.edu/index.html
+//https://rail.eecs.berkeley.edu/deeprlcourse/

@@ -155,7 +155,7 @@ export default function Hero({ visitorCount }: { visitorCount?: React.ReactNode 
             <div className="text-2xl tracking-tight">
               <span className="text-white/60">Writing</span>&nbsp;&nbsp;
               <Highlighter action="underline" color="#5315c0">
-                <LinkPreview
+                {/* <LinkPreview
                   url="https://asterdev.vercel.app/gemm-optimization"
                   imageSrc="/landings/matmulpp.png"
                   className="font-bold text-transparent"
@@ -163,7 +163,10 @@ export default function Hero({ visitorCount }: { visitorCount?: React.ReactNode 
                   <span className="font-serif tracking-wide text-white italic brightness-110">
                     MatMul++
                   </span>
-                </LinkPreview>
+                </LinkPreview> */}
+                <span className="font-serif tracking-wide text-white italic brightness-110">
+                    LLMs Unabstracted
+                  </span>
               </Highlighter>
             </div>
           </div>

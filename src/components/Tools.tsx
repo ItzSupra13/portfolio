@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { BsArrowUpRight } from "react-icons/bs";
 
 type Tool = {
   id: string;
@@ -35,17 +36,17 @@ const tools: Tool[] = [
 export default function Tools() {
   return (
     <section className="">
-      <div className="grid md:grid-cols-[125px_1fr] gap-x-10 gap-y-6">
+      <div className="grid md:grid-cols-[125px_1fr] gap-x-10 gap-y-4">
         {/* Section Label */}
-        <div className="md:pr-4 md:text-right">
+        <div className="md:pr-4 md:text-right mt-1">
           <p className="text-lg text-white/60 font-medium">Tools</p>
-          <p className="text-xs text-white/30 mt-0.5">Might be useful :)</p>
+          <p className="text-xs text-white/35 mt-0.5">Might be useful :)</p>
         </div>
 
-        {/* Content */}
-        <div className="space-y-3">
+        {/* Clean Hairline List */}
+        <div className="divide-y divide-white/[0.07] border-y border-dashed border-white/10">
           {tools.map((tool) => (
-            <ToolCard key={tool.id} tool={tool} />
+            <ToolRow key={tool.id} tool={tool} />
           ))}
         </div>
       </div>
@@ -53,82 +54,73 @@ export default function Tools() {
   );
 }
 
-function ToolCard({ tool }: { tool: Tool }) {
-  return (
-    <div className="group relative flex items-center gap-5 border border-dashed border-white/15 rounded-xl px-5 py-4 bg-white/[0.02] hover:bg-white/[0.035] transition-colors duration-200">
+function ToolRow({ tool }: { tool: Tool }) {
+  const inner = (
+    <>
+      {/* Architectural corner brackets that illuminate on hover */}
+      <span className="pointer-events-none absolute -top-px -left-px size-2 border-t border-l border-white/50 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+      <span className="pointer-events-none absolute -top-px -right-px size-2 border-t border-r border-white/50 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+      <span className="pointer-events-none absolute -bottom-px -left-px size-2 border-b border-l border-white/50 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+      <span className="pointer-events-none absolute -bottom-px -right-px size-2 border-b border-r border-white/50 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
       {/* Index */}
-      <span className="hidden sm:block font-mono text-[11px] text-white/15 select-none w-5 shrink-0">
+      <span className="hidden sm:block pt-0.5 font-mono text-xs text-white/25 transition-colors duration-300 group-hover:text-white/60 select-none">
         {tool.id}
       </span>
 
-      {/* Text */}
+      {/* Content */}
       <div className="flex-1 min-w-0">
-        <div className="flex items-center gap-2 mb-1 flex-wrap">
-          <h2 className="text-[15px] font-medium tracking-tight text-white">{tool.name}</h2>
+        <div className="flex items-center gap-2.5 flex-wrap">
+          <h3 className="text-[15px] font-medium tracking-tight text-white transition-transform duration-300 ease-out group-hover:translate-x-1">
+            {tool.name}
+          </h3>
 
-          {/* Tag */}
-          <span className="text-[10px] uppercase tracking-widest text-white/25 border border-dashed border-white/10 rounded-full px-2 py-0.5">
-            {tool.tag}
+          <span className="font-mono text-[11px] text-white/30">
+            / {tool.tag.toLowerCase()}
           </span>
 
-          {/* Paid badge */}
-          {tool.paid && (
-            <span className="text-[10px] font-medium tracking-tight text-amber-400/70 border border-dashed border-amber-400/20 rounded-full px-2 py-0.5">
-              {tool.price}
+          {tool.paid && tool.price && (
+            <span className="font-mono text-[11px] text-amber-400/80">
+              · {tool.price}
             </span>
           )}
 
-          {/* WIP badge */}
           {tool.wip && (
-            <span className="text-[10px] uppercase tracking-widest text-white/20 border border-dashed border-white/10 rounded-full px-2 py-0.5">
-              soon
-            </span>
+            <span className="text-xs text-white/30">— soon</span>
           )}
         </div>
-        <p className="text-[13px] text-white/40 tracking-tight leading-relaxed">
+
+        <p className="mt-1 text-sm text-white/45 leading-relaxed transition-colors duration-300 group-hover:text-white/65">
           {tool.description}
         </p>
       </div>
 
-      {/* Clip-path arrow button */}
-      <Link
-        href={tool.href}
-        className="relative shrink-0 group/btn"
-        aria-label={`Open ${tool.name}`}
-      >
-        <span
-          className="
-            flex items-center justify-center
-            w-9 h-9
-            bg-white/[0.06] text-white/40
-            hover:bg-white/[0.11] hover:text-white
-            transition-all duration-200
-            group-hover/btn:text-white
-          "
-          style={{
-            clipPath: "polygon(0% 0%, 80% 0%, 100% 20%, 100% 100%, 0% 100%)",
-          }}
-        >
-          <svg
-            width="13"
-            height="13"
-            viewBox="0 0 14 14"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.6"
-          >
-            <path d="M2 12L12 2M12 2H5M12 2v7" />
-          </svg>
+      {/* Diagonal sliding arrow */}
+      {!tool.wip && (
+        <span className="relative flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-md border border-white/10 bg-white/[0.02] text-white/40 transition-colors duration-300 group-hover:border-white/25 group-hover:bg-white/[0.06] group-hover:text-white mr-3">
+          <BsArrowUpRight className="size-3.5" />
         </span>
+      )}
+    </>
+  );
 
-        {/* Clipped corner accent */}
-        <span
-          className="absolute top-0 right-0 w-2 h-2 bg-white/15 group-hover/btn:bg-white/30 transition-colors duration-200"
-          style={{
-            clipPath: "polygon(100% 0%, 0% 0%, 100% 100%)",
-          }}
-        />
-      </Link>
-    </div>
+  const rowClasses =
+    "group relative flex items-center gap-5 px-3 py-4 transition-colors duration-300";
+
+  if (tool.wip) {
+    return (
+      <div className={`${rowClasses} opacity-60 cursor-default`}>
+        {inner}
+      </div>
+    );
+  }
+
+  return (
+    <Link
+      href={tool.href}
+      className={`${rowClasses} hover:bg-white/[0.025]`}
+    >
+      {inner}
+    </Link>
   );
 }

@@ -8,7 +8,7 @@ export const INITIAL_TARGET_PROJECTS: TargetProject[] = [
     description: 'Progression from naive global memory matmul to trying to beat CUBLAS. Document % of cuBLAS achieved at each milestone on a single GPU.',
     status: 'in-progress',
     targetTimeline: '2 Months',
-    techStack: ['CUDA', 'Nsight Compute', 'cuBLAS', ],
+    techStack: ['CUDA', 'Nsight Compute', 'cuBLAS',],
     notes: 'Definition of done: Written a harness that executes all kernels, times them properly, pushed to >80% cuBLAS parity with written breakdown of memory coalescing, bank conflict elimination, and register pressure and made a blog to store it all',
     repoUrl: 'https://github.com/ItzSupra13/sgemm'
   },
@@ -393,13 +393,89 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     id: 'llm-from-scratch',
     title: 'LLM modelling from scratch',
     url: 'https://cs336.stanford.edu/',
-    category: 'docs',
+    category: 'course',
     authorOrSource: 'Stanford',
     notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
     tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
     dateAdded: '2026-11-13',
     isFavorite: true
   },
-
-
+  {
+    id: 'eng-ai-agents',
+    title: 'Engineering AI Agents',
+    url: 'https://cs329z.stanford.edu/',
+    category: 'course',
+    authorOrSource: 'Stanford',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'ai-ha',
+    title: 'Artificial Intelligence Hardware Architectures',
+    url: 'https://www.ee.iitb.ac.in/academics/courses/EEO616/',
+    category: 'course',
+    authorOrSource: 'IIT Bombay',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'dist-ml',
+    title: 'Distributed ML',
+    url: 'https://uccl-project.github.io/distml/gpu-communication/ibgda/',
+    category: 'docs',
+    authorOrSource: 'UCCL Community',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'eff-ml',
+    title: 'On-device ML',
+    url: 'https://hanlab.mit.edu/courses/2026-fall-65940',
+    category: 'course',
+    authorOrSource: 'Stanford',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'buncho',
+    title: 'Interview Prep Site',
+    url: 'https://www.buncho.live/',
+    category: 'docs',
+    authorOrSource: 'Buncho',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'pract',
+    title: 'Building a tiny LLM Serving Engine',
+    url: 'https://skyzh.github.io/tiny-llm/',
+    category: 'docs',
+    authorOrSource: 'Tiny-LLM',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
+  {
+    id: 'dl-sys',
+    title: 'DL Systems Engineering',
+    url: 'https://dlsyscourse.org/',
+    category: 'course',
+    authorOrSource: 'Carnegie Mellon University',
+    notes: 'Examine RadixAttention prefix caching trees and comparative benchmark advantages over standard continuous batching.',
+    tags: ['SGLang', 'RadixAttention', 'Prefix Caching', 'Phase 5'],
+    dateAdded: '2026-11-13',
+    isFavorite: true
+  },
 ];
+//https://mlc.ai/agentic-gpu-programming-for-mlsys/chapters/overview.html
