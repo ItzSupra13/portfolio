@@ -7,7 +7,7 @@ export default function About() {
       <div className="grid md:grid-cols-[125px_1fr] gap-x-10 gap-y-4">
         <p className="text-lg text-[#8b8b8b] font-medium md:pr-4 md:pr-4 md:text-right">About</p>
 
-        <div className="max-w-2xl space-y-4 text-lg tracking-tight text-[#8b8b8b] leading-relaxed">
+        <div className="max-w-2xl space-y-4 text-lg tracking-tight text-[#8b8b8b] leading-relaxed pr-2 lg:pr-6.5">
           <p>
             I&apos;m <span className="text-white">Supratim Chakraborty</span> aka {"  "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
@@ -19,7 +19,7 @@ export default function About() {
             <span className="inline-flex items-center align-middle rounded-md bg-[#0d0d0d] px-2 py-1 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
               <Image
                 src="/mechanical-keyboard.svg"
-                alt="AsterDev Logo"
+                alt="Game Dev Signature Logo"
                 height={22}
                 width={22}
                 className="inline-block align-middle mr-1 select-none"
@@ -40,7 +40,7 @@ export default function About() {
             Currently learning and building <span className="text-[#72F17C] text-base">
               <Image
                 src="/graphics-card.png"
-                alt="AsterDev Logo"
+                alt="Graphics Card Logo"
                 height={20}
                 width={20}
                 className="inline-block align-middle -mt-0.5 select-none"
@@ -54,12 +54,12 @@ export default function About() {
             </span>
             {" "}& build for only two reasons:{" "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 py-1 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
-              <Image src="/flame.svg" alt="AsterDev Logo" height={20} width={20} className="select-none" draggable={false} />
+              <Image src="/flame.svg" alt="Genuine Flow State" height={20} width={20} className="select-none" draggable={false} />
               <span className="text-[#FFC28E] text-base pb-0.5">genuine interest</span>
             </span>
             {" "}, or it's{" "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 py-1 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
-              <Image src="/crt-monitor.svg" alt="AsterDev Logo" height={20} width={20} className="select-none" draggable={false} />
+              <Image src="/crt-monitor.svg" alt="Pay Me (respectfully)" height={20} width={20} className="select-none" draggable={false} />
               <span className="text-[#ABFC88] text-base pb-0.5">paid work</span>
             </span>
             {" "}worth shipping.
