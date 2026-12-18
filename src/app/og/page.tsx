@@ -140,6 +140,6 @@
 //     );
 // }
 
-export default function HolidayOptimizerPage() {
+export default function OgPage() {
   return (<>Og</>);
 }
