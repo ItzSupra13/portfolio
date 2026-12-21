@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
-import { Analytics } from '@vercel/analytics/next';
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,33 +15,80 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const OG_IMAGE_URL = "https://asterdev.vercel.app/og.png?v=2";
+const SITE_URL = "https://asterdev.vercel.app";
+const SITE_TITLE = "Aster Dev — Supratim Chakraborty | GPU Kernels & ML Systems";
+const SITE_DESCRIPTION =
+  "Supratim Chakraborty (Aster Dev) - Wannabe Game Developer building CUDA kernels and ML systems from scratch. Deep-dives on performance and RL.";
+const OG_IMAGE_URL = "/og.jpg";
+
+export const viewport: Viewport = {
+  themeColor: "#0d0d0d",
+};
 
 export const metadata: Metadata = {
-  title: "Aster Dev",
-  description: "Portfolio Website | Aster Dev | Supratim Chakraborty",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_TITLE,
+    template: "%s | Aster Dev",
+  },
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: "/",
+    types: { "application/rss+xml": "/feed" },
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   openGraph: {
-    title: "Aster Dev",
-    description: "Hi I'm Supratim Chakraborty aka Aster Dev & this is my portfolio website :)",
-    url: "https://asterdev.vercel.app",
-    siteName: "Asterdev",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
+    siteName: "Aster Dev",
+    locale: "en_US",
+    type: "website",
     images: [
       {
         url: OG_IMAGE_URL,
         width: 1200,
         height: 630,
-        alt: "Preview image",
+        alt: "Aster Dev — Supratim Chakraborty Portfolio",
       },
     ],
-    type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aster Dev",
-    description: "Portfolio Website | Supratim Chakraborty",
+    site: "@aster_dev_", // swap if your X handle differs
+    creator: "@aster_dev_",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     images: [OG_IMAGE_URL],
   },
-  alternates: { types: { "application/rss+xml": "/feed" } },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: "Aster Dev",
+      url: SITE_URL,
+      description: SITE_DESCRIPTION,
+    },
+    {
+      "@type": "Person",
+      name: "Supratim Chakraborty",
+      alternateName: "Aster Dev",
+      url: SITE_URL,
+      jobTitle: "ML Systems & GPU Kernel Engineer",
+      // sameAs: ["https://github.com/...", "https://x.com/..."],
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -52,6 +99,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <TooltipProvider>{children}</TooltipProvider>
         <Toaster richColors position="bottom-right" />
         <Analytics />

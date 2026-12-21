@@ -1,0 +1,15 @@
+# Aster Dev (Supratim Chakraborty)
+
+> Personal portfolio, technical writing, and web tools by Supratim Chakraborty (Aster Dev). Focused on GPU kernel engineering (CUDA), ML systems, reinforcement learning, and building things from scratch.
+
+## Technical Writing
+- [Optimizing MatMul to near-SOTA with CUDA](https://asterdev.vercel.app/blog/gemm-optimization): Deep-dive on writing and optimizing custom SGEMM CUDA kernels from scratch toward cuBLAS performance.
+- [Understanding AI Layoffs using Game Theory](https://asterdev.vercel.app/blog/layoff-gt): Game-theoretic modeling of firm automation incentives, demand loss, and labor dynamics.
+- [Hello World](https://asterdev.vercel.app/blog/hello-world): Introductory post on Aster Dev.
+
+## Ongoing Series & Tools
+- [200 Days of KPI](https://asterdev.vercel.app/200-days-of-kpi): Daily engineering log documenting Kernel, Performance & Inference Engineering progress.
+- [Holiday Optimizer](https://asterdev.vercel.app/tools/holiday-optimizer): Browser-based PTO planner that calculates optimal long weekends by country and remaining leave balance.
+
+## Optional
+- [RSS Feed](https://asterdev.vercel.app/feed): XML feed of published articles.

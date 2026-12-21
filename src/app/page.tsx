@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Experience from "@/components/Experience";
@@ -16,7 +17,17 @@ export default function Page() {
     <>
       <main className="relative min-h-screen overflow-x-hidden bg-[#0d0d0d] text-white selection:bg-white/10">
         <GridSection Hero showHashes showPattern showCrosshairs>
-          <Hero visitorCount={<VisitorCount />} />
+          <Hero visitorCount={
+            <Suspense
+              fallback={
+                <span className="tabular-nums text-white/40">
+                  <code className="rounded">67</code> views
+                </span>
+              }
+            >
+              <VisitorCount />
+            </Suspense>
+          } />
         </GridSection>
 
         <GridSection hideOnMobile topBorder={false} showHashes>
