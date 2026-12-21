@@ -226,7 +226,7 @@ export const DayMatrix: React.FC = () => {
                   <Sparkles className="w-3.5 h-3.5 text-lime-400" />
                   <span>200-Day Engineering Heatmap</span>
                 </span>
-                <div className="flex items-center gap-4">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                   <div className="flex items-center gap-1.5">
                     <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500 shadow-[0_0_6px_rgba(16,185,129,0.5)] inline-block" />
                     <span className="text-emerald-400">Completed</span>
@@ -261,7 +261,7 @@ export const DayMatrix: React.FC = () => {
                       type="button"
                       onClick={() => handleCellClick(num)}
                       title={`Day ${num}: ${day ? day.title : 'Planned Entry'}`}
-                      className={`h-7 rounded-md border font-mono text-[10px] font-medium flex items-center justify-center transition-all cursor-pointer ${cellStyle}`}
+                      className={`h-8 sm:h-7 rounded-md border font-mono text-[10px] font-medium flex items-center justify-center transition-all cursor-pointer ${cellStyle}`}
                     >
                       {num}
                     </button>

@@ -73,14 +73,14 @@ export const InteractiveBankConflict: React.FC = () => {
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md overflow-y-auto">
       <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-card/95 border border-emerald-500/30 rounded-2xl shadow-[0_8px_32px_rgba(4,24,18,0.5)] overflow-hidden">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-border/80 bg-muted/30">
-          <div className="flex items-center gap-3">
-            <div className="p-2 rounded-xl bg-lime-400/15 text-lime-400 border border-lime-400/30">
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-6 py-4 border-b border-border/80 bg-muted/30">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="p-2 rounded-xl bg-lime-400/15 text-lime-400 border border-lime-400/30 shrink-0">
               <Layers className="w-5 h-5" />
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h3 className="font-editorial text-lg font-bold text-foreground">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <h3 className="font-editorial text-base sm:text-lg font-bold text-foreground">
                   CUDA Shared Memory 32-Bank Conflict Simulator
                 </h3>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-lime-400/15 text-lime-300 border border-lime-400/30 font-semibold">
@@ -95,7 +95,7 @@ export const InteractiveBankConflict: React.FC = () => {
           <button
             type="button"
             onClick={() => setActiveLab(null)}
-            className="p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 shrink-0 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
             aria-label="Close modal"
           >
             <X className="w-5 h-5" />
@@ -103,7 +103,7 @@ export const InteractiveBankConflict: React.FC = () => {
         </div>
 
         {/* Content Body */}
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
           {/* Status Metrics Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
             <div className="p-3 rounded-xl border border-border/80 bg-card/60">

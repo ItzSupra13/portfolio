@@ -96,13 +96,13 @@ export default function InteractiveBandit() {
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md overflow-y-auto">
       <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-card border border-border rounded-2xl shadow-2xl text-foreground overflow-hidden my-auto">
         {/* Lab Top Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-border bg-card/90">
-          <div>
-            <div className="flex items-center gap-2">
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-6 py-4 border-b border-border bg-card/90">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="font-mono text-xs px-2 py-0.5 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 font-bold uppercase">
                 Interactive RL Lab 02
               </span>
-              <h3 className="font-editorial text-xl font-bold text-foreground">
+              <h3 className="font-editorial text-base sm:text-xl font-bold text-foreground">
                 Multi-Armed Bandit Exploration Testbed
               </h3>
             </div>
@@ -114,14 +114,14 @@ export default function InteractiveBandit() {
           <button
             type="button"
             onClick={() => setActiveLab(null)}
-            className="p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 shrink-0 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {/* Lab Content */}
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
           {/* 5 Arms Showcase */}
           <div className="grid grid-cols-1 sm:grid-cols-5 gap-3">
             {TRUE_MEANS.map((trueMean, armIdx) => {

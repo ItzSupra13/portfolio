@@ -11,7 +11,7 @@ export default function Personal() {
           Personal
         </p>
         <div className="space-y-4.5">
-          {/* <PostCard /> */}
+          <PostCard />
 
           {/* Stacked on mobile & tablet (<1024px), 2 columns on desktop (lg+) */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">

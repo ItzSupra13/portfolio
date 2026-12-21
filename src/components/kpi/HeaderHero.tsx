@@ -110,13 +110,13 @@ export const HeaderHero: React.FC = () => {
         <div className="mt-7 pt-1 flex justify-center">
           <nav
             aria-label="Section navigation"
-            className="flex flex-wrap items-center justify-center gap-2 p-1.5 rounded-2xl border border-emerald-500/25 bg-card/85 backdrop-blur-md font-mono text-xs shadow-[0_4px_28px_rgba(4,24,18,0.3)]"
+            className="flex items-center justify-start sm:justify-center gap-2 p-1.5 rounded-2xl border border-emerald-500/25 bg-card/85 backdrop-blur-md font-mono text-xs shadow-[0_4px_28px_rgba(4,24,18,0.3)] max-w-full overflow-x-auto no-scrollbar"
           >
             {/* 1. Daily Logbook Badge Tab */}
             <button
               type="button"
               onClick={() => setActiveNavPage('logbook')}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'logbook'
+              className={`flex shrink-0 items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'logbook'
                 ? 'bg-lime-400 text-slate-950 font-bold border border-lime-400'
                 : 'text-muted-foreground hover:text-foreground hover:bg-muted/70 hover:border-lime-400/20'
                 }`}
@@ -135,7 +135,7 @@ export const HeaderHero: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveNavPage('roadmap')}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'roadmap'
+              className={`flex shrink-0 items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'roadmap'
                 ? 'bg-lime-400 text-slate-950 font-bold border border-lime-400'
                 : 'text-muted-foreground hover:text-foreground hover:bg-muted/70 hover:border-lime-400/20'
                 }`}
@@ -154,7 +154,7 @@ export const HeaderHero: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveNavPage('simulations')}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'simulations'
+              className={`flex shrink-0 items-center gap-2 px-4 py-2 rounded-xl transition-all cursor-pointer ${activeNavPage === 'simulations'
                 ? 'bg-lime-400 text-slate-950 font-bold border border-lime-400'
                 : 'text-muted-foreground hover:text-foreground hover:bg-muted/70 hover:border-lime-400/20'
                 }`}

@@ -122,21 +122,6 @@
   color: #bef264;
 }
 
-/* The two permanent vertical rail lines with crisp emerald phosphor */
-.kpi-theme.grid-rail::before,
-.kpi-theme.grid-rail::after {
-  content: '';
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  background: rgba(52, 211, 153, 0.3);
-  pointer-events: none;
-  z-index: 50;
-}
-.kpi-theme.grid-rail::before { left: max(24px, calc(50% - 512px)); }
-.kpi-theme.grid-rail::after  { right: max(24px, calc(50% - 512px)); }
-
 /* Crosshair marker — emerald phosphor precision with lemongrass accent */
 .kpi-theme .ch {
   position: absolute;

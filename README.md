@@ -1,18 +1,13 @@
 - improve readme like https://www.harshitr.me/
 - make Send "message" only visible on laptop view
-- Add very tiny glassy blur at the bottom, make sure "try.." line is not hidden
-- https://www.opengraph.to/u/asterdev.vercel.app - fix og image issues
 - add doom to be playable without leaving my site
 - add a smooth popup card on writing when hovering
 - add /projects and /blog page with nice style linking to /project/(projects) where I break down decisions taken and all, and the /blogs page as well like https://utkarshxdev.vercel.app/projects
 - add kohsa
-- hover effect on post card name
-- activate postcard when done
 - maybe add a sponsors section maybe
-- experiment with projects card like: https://rakshity.me/
 - Improve github look like https://github.com/soumyachk101 + telemetry api for images like: https://github.com/soumyachk101/soumya-leetcode
-- add yt video feature in /project/[] and main page (ig?) and gemini summary feature from: https://mtrityunjay.site
-- improve ui of KPI and RL on mobile
+- add yt video feature in /project/[] and main page (ig?) and gemini summary feature     from: https://mrityunjay.site
+
 - improve on the tool
 - Tool 2 - Decision Roulette: Enter options you're struggling to choose between. Randomly select one, but include a short reflection period where you can discover whether you secretly wanted another option.
 - Tool 3 - Mark your presence like leave your thumbprint or some shi

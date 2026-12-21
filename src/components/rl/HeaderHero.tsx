@@ -84,16 +84,16 @@ export default function HeaderHero() {
       </div>
 
       {/* Badge Navigation (Paged Quick Nav) */}
-      <div className="mt-6 pt-2 flex justify-center">
+      <div className="mt-6 pt-2 px-4 sm:px-6 flex justify-center">
         <nav
           aria-label="Section navigation"
-          className="flex flex-wrap items-center justify-center gap-2 p-1.5 rounded-xl border border-border bg-muted/30 font-mono text-xs shadow-sm"
+          className="flex items-center justify-start sm:justify-center gap-2 p-1.5 rounded-xl border border-border bg-muted/30 font-mono text-xs shadow-sm max-w-full overflow-x-auto no-scrollbar"
         >
           {/* 1. Daily Logbook Badge Tab */}
           <button
             type="button"
             onClick={() => setActiveNavPage('logbook')}
-            className={`flex items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'logbook'
+            className={`flex shrink-0 items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'logbook'
               ? 'bg-foreground text-background font-semibold shadow-sm'
               : 'text-muted-foreground hover:text-foreground hover:bg-muted/60'
               }`}
@@ -112,7 +112,7 @@ export default function HeaderHero() {
           <button
             type="button"
             onClick={() => setActiveNavPage('roadmap')}
-            className={`flex items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'roadmap'
+            className={`flex shrink-0 items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'roadmap'
               ? 'bg-foreground text-background font-semibold shadow-sm'
               : 'text-muted-foreground hover:text-foreground hover:bg-muted/60'
               }`}
@@ -131,7 +131,7 @@ export default function HeaderHero() {
           <button
             type="button"
             onClick={() => setActiveNavPage('simulations')}
-            className={`flex items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'simulations'
+            className={`flex shrink-0 items-center gap-2 px-3.5 py-2 rounded-lg transition-all cursor-pointer ${activeNavPage === 'simulations'
               ? 'bg-foreground text-background font-semibold shadow-sm'
               : 'text-muted-foreground hover:text-foreground hover:bg-muted/60'
               }`}

@@ -153,13 +153,13 @@ export const InteractiveRoofline: React.FC = () => {
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-background/80 backdrop-blur-md animate-in fade-in duration-200">
       <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-card/95 border border-emerald-500/30 rounded-2xl shadow-[0_8px_32px_rgba(4,24,18,0.5)] text-foreground overflow-hidden my-auto">
         {/* Modal Top Bar */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-border/80 bg-muted/40">
-          <div className="flex items-center gap-3">
-            <div className="p-2 rounded-xl bg-lime-400/15 text-lime-400 border border-lime-400/30">
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-6 py-4 border-b border-border/80 bg-muted/40">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="p-2 rounded-xl bg-lime-400/15 text-lime-400 border border-lime-400/30 shrink-0">
               <Activity className="w-5 h-5" />
             </div>
-            <div>
-              <div className="font-editorial text-lg font-bold text-foreground">
+            <div className="min-w-0">
+              <div className="font-editorial text-base sm:text-lg font-bold text-foreground">
                 GPU Roofline Model & Operational Intensity Analyzer
               </div>
               <div className="text-xs text-muted-foreground font-mono">
@@ -170,7 +170,7 @@ export const InteractiveRoofline: React.FC = () => {
           <button
             type="button"
             onClick={() => setActiveLab(null)}
-            className="p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 shrink-0 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
             aria-label="Close modal"
           >
             <X className="w-5 h-5" />
@@ -178,7 +178,7 @@ export const InteractiveRoofline: React.FC = () => {
         </div>
 
         {/* Content Body */}
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
           {/* Top Control Strip: GPU Selector */}
           <div className="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl border border-emerald-500/25 bg-muted/30 text-xs font-mono">
             <div className="flex items-center gap-2">

@@ -148,20 +148,14 @@
    on large screens). Everything else is done per-section.
 ──────────────────────────────────────────────────────────── */
 
-/* The two permanent vertical rail lines */
-.grid-rail::before,
-.grid-rail::after {
-  content: '';
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  background: rgba(255, 255, 255, 0.07);
-  pointer-events: none;
-  z-index: 50;
+/* Hide scrollbar for clean horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
-.grid-rail::before { left: max(24px, calc(50% - 512px)); }
-.grid-rail::after  { right: max(24px, calc(50% - 512px)); }
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
 
 /* Crosshair marker — used at section boundary intersections */
 .ch {

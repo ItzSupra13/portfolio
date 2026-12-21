@@ -172,10 +172,10 @@ ${day.gotchas && day.gotchas.length > 0 ? `**Gotchas:**\n${day.gotchas.map(g => 
       {/* PyTorch / CUDA Implementation Block */}
       {day.codeSnippet && (
         <div className="my-6 rounded-xl border border-emerald-500/25 overflow-hidden font-mono text-xs bg-muted/20 shadow-sm">
-          <div className="flex items-center justify-between px-4 py-2.5 bg-muted/60 border-b border-border/80">
-            <div className="flex items-center gap-2 text-foreground font-mono text-[11px]">
-              <Code2 className="w-3.5 h-3.5 text-lime-400" />
-              <span className="font-semibold text-foreground">{day.codeSnippet.title}</span>
+          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-muted/60 border-b border-border/80">
+            <div className="flex min-w-0 items-center gap-2 text-foreground font-mono text-[11px]">
+              <Code2 className="w-3.5 h-3.5 text-lime-400 shrink-0" />
+              <span className="font-semibold text-foreground truncate">{day.codeSnippet.title}</span>
               <span className="text-muted-foreground">({day.codeSnippet.language})</span>
             </div>
             <div className="flex items-center gap-3">

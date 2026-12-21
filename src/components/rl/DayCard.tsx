@@ -183,10 +183,10 @@ ${day.gotchas && day.gotchas.length > 0 ? `**Gotchas:**\n${day.gotchas.map(g => 
       {/* PyTorch / Python Implementation Block */}
       {day.codeSnippet && (
         <div className="my-6 rounded-lg border border-border overflow-hidden font-mono text-xs bg-muted/10">
-          <div className="flex items-center justify-between px-4 py-2.5 bg-muted/40 border-b border-border">
-            <div className="flex items-center gap-2 text-foreground font-mono text-[11px]">
-              <Code2 className="w-3.5 h-3.5 text-muted-foreground" />
-              <span className="font-semibold">{day.codeSnippet.title}</span>
+          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-muted/40 border-b border-border">
+            <div className="flex min-w-0 items-center gap-2 text-foreground font-mono text-[11px]">
+              <Code2 className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
+              <span className="font-semibold truncate">{day.codeSnippet.title}</span>
               <span className="text-muted-foreground">({day.codeSnippet.language})</span>
             </div>
             <div className="flex items-center gap-3">

@@ -216,13 +216,13 @@ export default function InteractiveGridworld() {
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md overflow-y-auto">
       <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-card border border-border rounded-2xl shadow-2xl text-foreground overflow-hidden my-auto">
         {/* Lab Top Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-border bg-card/90">
-          <div>
-            <div className="flex items-center gap-2">
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-6 py-4 border-b border-border bg-card/90">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 font-bold uppercase">
                 Interactive RL Lab 01
               </span>
-              <h3 className="font-editorial text-xl font-bold text-foreground">
+              <h3 className="font-editorial text-base sm:text-xl font-bold text-foreground">
                 GridWorld Bellman Value Iteration
               </h3>
             </div>
@@ -234,14 +234,14 @@ export default function InteractiveGridworld() {
           <button
             type="button"
             onClick={() => { setIsAutoRunning(false); setActiveLab(null); }}
-            className="p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 shrink-0 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {/* Lab Body */}
-        <div className="flex-1 overflow-y-auto p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
           {/* Left: 4x4 GridWorld Canvas */}
           <div className="lg:col-span-7 flex flex-col items-center justify-center bg-muted/20 p-6 rounded-xl border border-border">
             <div className="grid grid-cols-4 gap-2.5 w-full max-w-md aspect-square">

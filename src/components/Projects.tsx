@@ -45,11 +45,10 @@ export default function Work() {
                     setActiveTab(tab);
                     setShowAll(false);
                   }}
-                  className={`cursor-pointer border border-dashed transition-all duration-200 ${
-                    isActive
+                  className={`cursor-pointer border border-dashed transition-all duration-200 ${isActive
                       ? "border-white bg-white text-black"
                       : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
-                  }`}
+                    }`}
                 >
                   {tab}
                 </Badge>
@@ -74,11 +73,10 @@ export default function Work() {
                   <div
                     onClick={() => !project.wip && window.open(project.liveUrl, "_blank")}
                     style={{ "--accent": accent } as React.CSSProperties}
-                    className={`group relative max-w-[800px] overflow-hidden rounded-2xl border border-dashed transition-all duration-300 md:min-h-[125px] md:border-dashed md:bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_60%,#141418_100%)] ${
-                      project.wip
+                    className={`group relative max-w-[800px] overflow-hidden rounded-2xl border border-dashed transition-all duration-300 md:min-h-[125px] md:border-dashed md:bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_60%,#141418_100%)] ${project.wip
                         ? "cursor-default border-white/10 md:border-white/15"
                         : "cursor-pointer border-white/15 hover:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] active:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] md:border-white/20 md:hover:border-[color-mix(in_srgb,var(--accent)_45%,transparent)]"
-                    }`}
+                      }`}
                   >
                     {/* WIP — cold vignette tint (Desktop) */}
                     {project.wip && (
@@ -112,11 +110,10 @@ export default function Work() {
                     {!project.wip && (
                       <div className="pointer-events-none absolute inset-0 z-10 hidden opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:block">
                         <div
-                          className={`absolute bottom-0 h-36 w-112 translate-y-[30%] rounded-full blur-2xl ${
-                            side === "right"
+                          className={`absolute bottom-0 h-36 w-112 translate-y-[30%] rounded-full blur-2xl ${side === "right"
                               ? "left-12 translate-x-[-30%]"
                               : "right-12 translate-x-[30%]"
-                          }`}
+                            }`}
                           style={{
                             background: `radial-gradient(circle at center, color-mix(in srgb, ${accent} 25%, transparent) 0%, color-mix(in srgb, ${accent} 12%, transparent) 15%, color-mix(in srgb, ${accent} 5%, transparent) 35%, transparent 55%)`,
                           }}
@@ -181,9 +178,8 @@ export default function Work() {
 
                     {/* Desktop preview panel */}
                     <div
-                      className={`absolute inset-y-0 hidden w-[45%] overflow-hidden md:block ${
-                        side === "right" ? "right-0" : "left-0"
-                      }`}
+                      className={`absolute inset-y-0 hidden w-[45%] overflow-hidden md:block ${side === "right" ? "right-0" : "left-0"
+                        }`}
                     >
                       <div style={{ width: "100%", height: "500px", position: "relative" }}>
                         <GradientASCII
@@ -216,16 +212,17 @@ export default function Work() {
 
                       {/* Directional horizontal seam blend */}
                       <div
-                        className={`absolute inset-0 from-[#0e0e11] via-[#0e0e11]/30 to-transparent ${
-                          side === "right" ? "bg-gradient-to-r" : "bg-gradient-to-l"
-                        }`}
+                        className={`absolute inset-0 from-[#0e0e11] via-[#0e0e11]/30 to-transparent ${side === "right" ? "bg-gradient-to-r" : "bg-gradient-to-l"
+                          }`}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0e0e11] via-[#0e0e11]/20 to-transparent" />
 
                       {project.wip && <div className="absolute inset-0 bg-[#0e0e11]/75" />}
 
                       {/* Screenshot */}
-                      <div
+                      
+                      {/* Shift up */}
+                      {/* <div
                         className={`absolute top-5 left-1/2 w-[75%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1 ${
                           side === "right" ? "ml-2" : "-ml-2"
                         }`}
@@ -243,15 +240,35 @@ export default function Work() {
                             }
                           />
                         </div>
+                      </div> */}
+
+                      {/* Scale */}
+                      <div
+                        className={`absolute top-5 left-1/2 w-[75%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 ease-out ${side === "right" ? "ml-2" : "-ml-2"
+                          } ${!project.wip ? "group-hover:scale-[1.03]" : ""}`}
+                      >
+                        <div className="relative aspect-[16/10] w-full">
+                          <Image
+                            src={project.landing}
+                            alt={project.title}
+                            fill
+                            className="object-cover object-top"
+                            style={
+                              project.wip
+                                ? { filter: "blur(14px) grayscale(1) brightness(0.25)" }
+                                : {}
+                            }
+                          />
+                        </div>
                       </div>
+
                       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-[#0e0e11] to-transparent" />
                     </div>
 
                     {/* Content */}
                     <div
-                      className={`relative z-20 flex flex-col justify-center px-5 pt-4 pb-5 md:w-[55%] md:px-6 md:py-6 ${
-                        side === "left" ? "md:ml-auto" : ""
-                      } ${project.wip ? "select-none" : ""}`}
+                      className={`relative z-20 flex flex-col justify-center px-5 pt-4 pb-5 md:w-[55%] md:px-6 md:py-6 ${side === "left" ? "md:ml-auto" : ""
+                        } ${project.wip ? "select-none" : ""}`}
                     >
                       {/* Title row */}
                       <div
@@ -347,9 +364,8 @@ export default function Work() {
               <span>{showAll ? "Collapse" : "View all"}</span>
 
               <FaAngleDown
-                className={`transition-all duration-300 ${
-                  showAll ? "scale-110 rotate-180" : ""
-                } group-hover:translate-y-0.5`}
+                className={`transition-all duration-300 ${showAll ? "scale-110 rotate-180" : ""
+                  } group-hover:translate-y-0.5`}
               />
             </button>
           )}
