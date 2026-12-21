@@ -13,7 +13,7 @@ import { Highlighter } from "@/components/ui/highlighter";
 import { Badge } from "@/components/ui/badge";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import GradientASCII from "@/components/web/GradientASCII";
-import { CompanyLogoData, PROJECTS } from "@/lib/constants";
+import { CompanyLogoData, PROJECTS, formatCompletedAt } from "@/lib/constants";
 
 const TABS = ["All", "Full-Stack", "ML & DL", "AI Agent", "LLM"] as const;
 type Tab = (typeof TABS)[number];
@@ -189,7 +189,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 softness={0.5}
                 scale={1}
                 flow={0.5}
-                speed={1}
+                speed={20}
                 gradientOpacity={0.9}
                 grain={0.08}
                 variation={0}
@@ -253,6 +253,14 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 className="min-w-0"
                 style={isWip ? { filter: "blur(5px)", opacity: 0.2 } : undefined}
               >
+                {project.completedAt && !isWip && (
+                  <p className="mb-1 font-mono text-[10px] uppercase tracking-wider text-white/35">
+                    Finished ·{" "}
+                    <time dateTime={project.completedAt}>
+                      {formatCompletedAt(project.completedAt)}
+                    </time>
+                  </p>
+                )}
                 <h2
                   className={`text-xl font-medium tracking-tight text-white`}
                 >

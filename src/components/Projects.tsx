@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { FaGithub, FaAngleDown } from "react-icons/fa";
-import { PROJECTS } from "@/lib/constants";
+import { PROJECTS, formatCompletedAt } from "@/lib/constants";
 import { Badge } from "@/components/ui/badge";
 import { ArrowUpRightIcon } from "lucide-react";
 import Link from "next/link";
@@ -278,6 +278,16 @@ export default function Work() {
                       className={`relative z-20 flex flex-col justify-center px-5 pt-4 pb-5 md:w-[55%] md:px-6 md:py-6 ${side === "left" ? "md:ml-auto" : ""
                         } ${project.wip ? "select-none" : ""}`}
                     >
+                      {/* Finished date */}
+                      {project.completedAt && !project.wip && (
+                        <p className="mb-1.5 font-mono text-[10px] uppercase tracking-wider text-white/35">
+                          Finished ·{" "}
+                          <time dateTime={project.completedAt}>
+                            {formatCompletedAt(project.completedAt)}
+                          </time>
+                        </p>
+                      )}
+
                       {/* Title row */}
                       <div
                         className="mb-2.5 flex items-center gap-3 md:mb-3"

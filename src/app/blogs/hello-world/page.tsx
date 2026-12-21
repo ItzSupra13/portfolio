@@ -35,7 +35,7 @@ export default function BlogPage() {
           href="/"
           className="text-sm text-white/40 hover:text-white/70 transition-colors flex items-center gap-2 mb-10"
         >
-          ↩︎ BACK
+          ↩︎{"⠀"}BACK
         </Link>
 
         <div className="flex items-center justify-between text-sm text-white/40 mb-6">
@@ -147,7 +147,7 @@ export default function BlogPage() {
             psychology, my parent's love, a pinch of that fake glazing my friends do.
           </p>
           <p>
-            Who knows what will become of me, but in the end I just wanna say <br />{" "}
+            Who knows what will become of me, but in the end I just wanna say <br />{" "}<br/>
             <span className="text-white">
               "Hello World, Im here to make a bucket load of money, with the healthy kind of greed
               and a honest path"

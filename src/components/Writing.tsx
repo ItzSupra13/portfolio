@@ -84,7 +84,15 @@ export default function Writing() {
         <p className="text-lg text-white/60 font-medium md:pr-4 md:text-right">
           Writing
         </p>
-        <div className="hidden md:block border-t border-dashed border-white/10" />
+        <div className="flex items-center gap-4">
+          <div className="hidden flex-1 border-t border-dashed border-white/10 md:block" />
+          <Link
+            href="/blogs"
+            className="shrink-0 font-mono text-xs text-white/40 transition-colors hover:text-white"
+          >
+            All writings →
+          </Link>
+        </div>
       </div>
 
       {/* Segregated Category Rows */}
@@ -114,7 +122,7 @@ export default function Writing() {
                 <div className="divide-y divide-white/5 overflow-hidden">
                   {items.map((item) => (
                     <Link
-                      href={`/blog/${item.slug}`}
+                      href={`/blogs/${item.slug}`}
                       key={`${item.slug}-${item.title}`}
                       style={
                         {

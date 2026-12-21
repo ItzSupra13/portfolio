@@ -8,10 +8,19 @@ interface Project {
   category: "Full-Stack" | "ML & DL" | "AI Agent" | "LLM";
   sourceUrl?: string;
   liveUrl: string;
+  completedAt?: string; // "yyyy-mm"
   wip?:boolean;
   wipHint?:string;
   colors: string[];
   landingSide?: "left" | "right";
+}
+
+const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+
+export function formatCompletedAt(value: string) {
+  const [year, month] = value.split("-");
+  const label = MONTHS[Number(month) - 1];
+  return `${label ?? month} ${year?.slice(-2) ?? ""}`.trim();
 }
 export const PROJECTS: Project[] = [
   {
@@ -25,6 +34,7 @@ export const PROJECTS: Project[] = [
   		sourceUrl: 'https://github.com/ItzSupra13/sgemm',
   		liveUrl: 'https://asterdev.vercel.app/blog/gemm-optimization',
       colors: ["#059669", "#f0fdf4", "#86efac", "#22c55e"],
+      completedAt: "2026-02"
   },
   // {
   //   id: 1,

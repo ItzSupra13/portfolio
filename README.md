@@ -2,11 +2,11 @@
 - make Send "message" only visible on laptop view
 - add doom to be playable without leaving my site
 - add a smooth popup card on writing when hovering
-- and /blog page with nice style and the /blogs page as well like https://utkarshxdev.vercel.app/projects
+- and /blog page with nice style and the /blogs page as well like https://utkarshxdev.vercel.app/projects (change <- cd and underline colors)
+- add yt video feature from: https://mrityunjay.site
 - add kohsa
 - maybe add a sponsors section maybe
 - Improve github look like https://github.com/soumyachk101 + telemetry api for images like: https://github.com/soumyachk101/soumya-leetcode
-- add yt video feature in /project/[] and main page (ig?) and gemini summary feature     from: https://mrityunjay.site
 
 - improve on the tool
 - Tool 2 - Decision Roulette: Enter options you're struggling to choose between. Randomly select one, but include a short reflection period where you can discover whether you secretly wanted another option.
