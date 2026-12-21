@@ -10,7 +10,7 @@ export default function Education() {
           {/* Item */}
           <div className="grid gap-3 md:grid-cols-[100px_1fr]">
             {/* Date */}
-            <p className="text-[13px] font-medium text-[#8b8b8b] md:pt-1">2024 — 2028</p>
+            <p className="text-[13px] font-medium text-muted-foreground md:pt-1">2024 — 2028</p>
 
             {/* Content */}
             <div className="space-y-2">
@@ -35,7 +35,7 @@ export default function Education() {
               </div>
 
               {/* Description */}
-              <p className="max-w-xl text-[16px] leading-relaxed tracking-tight text-[#8b8b8b] sm:text-base">
+              <p className="max-w-xl text-[16px] leading-relaxed tracking-tight text-muted-foreground sm:text-base">
                 Specializing in <span className="text-zinc-200">Reinforcement Learning</span>, 
                 Game Theory, and <span className="text-zinc-200">how LLMs work via Inference Engineering</span>. 
                 Designing production-grade pipelines for agentic simulations and gpu threads.
@@ -46,7 +46,7 @@ export default function Education() {
           {/* Item */}
           <div className="grid gap-4 md:grid-cols-[100px_1fr]">
             {/* Date */}
-            <p className="text-[13px] font-medium text-[#8b8b8b] md:pt-1">2024 — 2028</p>
+            <p className="text-[13px] font-medium text-muted-foreground md:pt-1">2024 — 2028</p>
 
             {/* Content */}
             <div className="space-y-2">
@@ -73,7 +73,7 @@ export default function Education() {
               </div>
 
               {/* Description */}
-              <p className="max-w-xl text-[16px] leading-relaxed tracking-tight text-[#8b8b8b] sm:text-base">
+              <p className="max-w-xl text-[16px] leading-relaxed tracking-tight text-muted-foreground sm:text-base">
                 Applying <span className="text-zinc-200">Robot Learning</span> principles to 
                 the future of <span className="text-zinc-200">Autonomous Robotic Systems</span>. 
                 Leveraging Machine Learning to solve challenges in kinematics, and real-time physical simulations via Reinforcement Learning.

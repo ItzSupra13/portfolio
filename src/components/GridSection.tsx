@@ -3,7 +3,6 @@ import React from "react";
 interface GridSectionProps {
   children: React.ReactNode;
   showHashes?: boolean;
-  showOuterDots?: boolean;
   showCrosshairs?: boolean;
   showPattern?: boolean;
   Hero?: boolean;
@@ -16,7 +15,6 @@ interface GridSectionProps {
 export function GridSection({
   children,
   showHashes = false,
-  showOuterDots = false,
   showCrosshairs = false,
   showPattern = false,
   topBorder = true,
@@ -44,17 +42,9 @@ export function GridSection({
         className={`pointer-events-none absolute top-0 right-0 bottom-0 z-50 border-l border-white/10 ${displayClass} ${showHashes ? "hash-zone-r" : ""}`}
         style={{ width: rail }}
       />
-      {/* Dots */}
-      {showOuterDots && (
-        <>
-          <div className={`dot-zone-l ${displayClass}`} />
-          <div className={`dot-zone-r ${displayClass}`} />
-        </>
-      )}
-
-      {/* Horizontal Rules (Usually you want to keep these on mobile to separate sections!) */}
-      {topBorder && <div className={`h-rule ${displayClass}`} style={{ top: 0 }} />}
-      {bottomBorder && <div className={`h-rule ${displayClass}`} style={{ bottom: 0 }} />}
+      {/* Horizontal Rules (kept on mobile to separate sections) */}
+      {topBorder && <div className="h-rule" style={{ top: 0 }} />}
+      {bottomBorder && <div className="h-rule" style={{ bottom: 0 }} />}
 
       {/* Crosshairs */}
       {showCrosshairs && (

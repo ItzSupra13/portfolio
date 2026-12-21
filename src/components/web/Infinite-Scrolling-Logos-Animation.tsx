@@ -67,7 +67,7 @@ const InfiniteScrollingLogosAnimation = ({
             <p className="text-white font-medium whitespace-nowrap">
               {company.name}
             </p>
-            <p className="text-xs text-[#8b8b8b] whitespace-nowrap">
+            <p className="text-xs text-muted-foreground whitespace-nowrap">
               {company.usage}
             </p>
           </div>

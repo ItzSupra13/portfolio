@@ -20,7 +20,7 @@ export default function Experience() {
               </div>
 
               {/* Date */}
-              <p className="mb-2 text-xs text-[#8b8b8b]">November 2025 — November 2025</p>
+              <p className="mb-2 text-xs text-muted-foreground">November 2025 — November 2025</p>
 
               {/* Role */}
               <h3 className="text-lg font-semibold tracking-tight text-white">Freelance</h3>
@@ -39,31 +39,6 @@ export default function Experience() {
                 my Client.
               </p>
             </div>
-
-            {/* Item */}
-            {/* <div className="relative pl-10">
-									<div className="absolute left-3 -translate-x-1/2 top-1.5 flex items-center justify-center w-6 h-6 rounded-full bg-[#0e0e11] border border-white/20">
-										<div className="w-2.5 h-2.5 rounded-full bg-white/40" />
-									</div>
-
-									<p className="text-xs text-white/40 mb-2">
-										January 2024 — February 2025
-									</p>
-
-									<h3 className="text-lg font-semibold text-white tracking-tight">
-										Full Stack Developer
-									</h3>
-
-									<p className="text-sm text-white/60 mb-3">
-										Freelance Projects
-									</p>
-
-									<p className="max-w-xl text-sm leading-relaxed text-zinc-400">
-										Built multiple client applications including dashboards,
-										AI-powered tools, and performance-focused landing pages.
-										Integrated APIs and optimized backend workflows.
-									</p>
-								</div> */}
 
             {/* Item */}
             <div className="relative pl-10">

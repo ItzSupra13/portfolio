@@ -17,7 +17,7 @@ export default function Contact() {
   const handleSubmit = async () => {
     const newErrors: Record<string, boolean> = {};
     if (!name.trim()) newErrors.name = true;
-    if (!email.trim()) newErrors.email = true;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) newErrors.email = true;
     if (!message.trim()) newErrors.message = true;
 
     if (Object.keys(newErrors).length > 0) {
@@ -135,13 +135,13 @@ export default function Contact() {
               </div>
 
               {/* Footer Row */}
-              <div className="flex items-center justify-between gap-4">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                 <p className="text-xs leading-relaxed text-white/20">
                   or email at <span className="text-white/40">itzasterdev@gmail.com</span>, sending pigeons is fine as well!
                 </p>
                 <button
                   onClick={handleSubmit}
-                  className="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-dashed border-white/20 bg-gradient-to-b from-[#f0652f] to-[#d44d1d] px-5 py-2.5 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:border-white/40 hover:shadow-[0_0_18px_rgba(240,101,47,0.35)] active:scale-[0.97]"
+                  className="flexshrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-dashed border-white/20 bg-gradient-to-b from-[#f0652f] to-[#d44d1d] px-5 py-2.5 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:border-white/40 hover:shadow-[0_0_18px_rgba(240,101,47,0.35)] active:scale-[0.97] sm:w-auto"
                 >
                   Send message
                   <svg

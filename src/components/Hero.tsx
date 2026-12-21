@@ -14,7 +14,6 @@ import { Highlighter } from "@/components/ui/highlighter";
 import { useEffect, useState, useMemo } from "react";
 import { BsClock } from "react-icons/bs";
 import Link from "next/link";
-import { LinkPreview } from "@/components/ui/link-preview";
 import { MdMarkEmailRead } from "react-icons/md";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Kbd } from "./ui/kbd";

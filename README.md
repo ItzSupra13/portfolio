@@ -2,7 +2,7 @@
 - make Send "message" only visible on laptop view
 - add doom to be playable without leaving my site
 - add a smooth popup card on writing when hovering
-- add /projects and /blog page with nice style linking to /project/(projects) where I break down decisions taken and all, and the /blogs page as well like https://utkarshxdev.vercel.app/projects
+- and /blog page with nice style and the /blogs page as well like https://utkarshxdev.vercel.app/projects
 - add kohsa
 - maybe add a sponsors section maybe
 - Improve github look like https://github.com/soumyachk101 + telemetry api for images like: https://github.com/soumyachk101/soumya-leetcode

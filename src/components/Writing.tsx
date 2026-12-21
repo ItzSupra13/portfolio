@@ -143,7 +143,7 @@ export default function Writing() {
                       </div>
 
                       {/* Right */}
-                      <div className="flex h-6 shrink-0 items-center gap-1 whitespace-nowrap text-sm text-[#8f8f8f] transition-colors group-hover:text-[var(--c)]">
+                      <div className="flex h-6 shrink-0 items-center gap-1 whitespace-nowrap text-sm text-muted-foreground transition-colors group-hover:text-[var(--c)]">
                         <BsClock className="size-3.5 shrink-0" />
                         <span className="ml-1 font-mono tracking-tighter">
                           {item.readTime}

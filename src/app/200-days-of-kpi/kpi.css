@@ -139,25 +139,17 @@
 .kpi-theme .ch::before { width: 1px; height: 100%; left: 50%; top: 0; }
 .kpi-theme .ch::after  { width: 100%; height: 1px; top: 50%; left: 0; }
 
-.kpi-theme .ch-tl { top: 0;    left: max(24px, calc(50% - 512px)); transform: translate(-50%, -50%); }
-.kpi-theme .ch-tr { top: 0;    right: max(24px, calc(50% - 512px)); transform: translate(50%, -50%); }
-.kpi-theme .ch-bl { bottom: 0; left: max(24px, calc(50% - 512px)); transform: translate(-50%, 50%); }
-.kpi-theme .ch-br { bottom: 0; right: max(24px, calc(50% - 512px)); transform: translate(50%, 50%); }
-
-/* Dot grid zone — center band with clean solid background */
-.kpi-theme .dot-zone {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-}
+.kpi-theme .ch-tl { top: 0;    left: var(--rail-offset); transform: translate(-50%, -50%); }
+.kpi-theme .ch-tr { top: 0;    right: var(--rail-offset); transform: translate(50%, -50%); }
+.kpi-theme .ch-bl { bottom: 0; left: var(--rail-offset); transform: translate(-50%, 50%); }
+.kpi-theme .ch-br { bottom: 0; right: var(--rail-offset); transform: translate(50%, 50%); }
 
 /* Hash texture zone — outer gutters with deep dark forest tone and emerald boundary */
 .kpi-theme .hash-zone-l,
 .kpi-theme .hash-zone-r {
   position: absolute;
   top: 0; bottom: 0;
-  width: max(24px, calc(50% - 512px));
+  width: var(--rail-offset);
   background-color: #03140e;
   pointer-events: none;
   z-index: 0;
@@ -194,6 +186,6 @@
     pointer-events: none;
     z-index: 50;
   }
-  .kpi-theme.grid-rail::before { left: max(24px, calc(50% - 512px)); }
-  .kpi-theme.grid-rail::after  { right: max(24px, calc(50% - 512px)); }
+  .kpi-theme.grid-rail::before { left: var(--rail-offset); }
+  .kpi-theme.grid-rail::after  { right: var(--rail-offset); }
 }

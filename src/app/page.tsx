@@ -69,7 +69,7 @@ export default function Page() {
 
         {/* FOOTER */}
         <GridSection showHashes hideOnMobile topBorder={false}>
-          <footer className="mx-2 flex flex-col items-center justify-center gap-3 text-sm text-[#8b8b8b] sm:flex-row">
+          <footer className="mx-2 flex flex-col items-center justify-center gap-3 text-sm text-muted-foreground sm:flex-row">
             <span>
               try <code className="rounded px-1 text-white">curl -L asterdev.vercel.app</code>
             </span>

@@ -34,26 +34,34 @@ export default function Work() {
 
         <div className="mt-1 space-y-6">
           {/* Tabs */}
-          <div className="flex max-w-[700px] flex-wrap gap-3">
-            {TABS.map((tab) => {
-              const isActive = activeTab === tab;
+          <div className="flex max-w-[700px] items-start justify-between gap-3">
+            <div className="flex flex-wrap gap-3">
+              {TABS.map((tab) => {
+                const isActive = activeTab === tab;
 
-              return (
-                <Badge
-                  key={tab}
-                  onClick={() => {
-                    setActiveTab(tab);
-                    setShowAll(false);
-                  }}
-                  className={`cursor-pointer border border-dashed transition-all duration-200 ${isActive
-                      ? "border-white bg-white text-black"
-                      : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
-                    }`}
-                >
-                  {tab}
-                </Badge>
-              );
-            })}
+                return (
+                  <Badge
+                    key={tab}
+                    onClick={() => {
+                      setActiveTab(tab);
+                      setShowAll(false);
+                    }}
+                    className={`cursor-pointer border border-dashed transition-all duration-200 ${isActive
+                        ? "border-white bg-white text-black"
+                        : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
+                      }`}
+                  >
+                    {tab}
+                  </Badge>
+                );
+              })}
+            </div>
+            <Link
+              href="/projects"
+              className="shrink-0 pt-1 font-mono text-xs text-white/40 transition-colors hover:text-white"
+            >
+              All projects →
+            </Link>
           </div>
 
           {/* Projects */}
@@ -222,7 +230,7 @@ export default function Work() {
                       {/* Screenshot */}
                       
                       {/* Shift up */}
-                      {/* <div
+                      <div
                         className={`absolute top-5 left-1/2 w-[75%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1 ${
                           side === "right" ? "ml-2" : "-ml-2"
                         }`}
@@ -240,10 +248,10 @@ export default function Work() {
                             }
                           />
                         </div>
-                      </div> */}
+                      </div>
 
                       {/* Scale */}
-                      <div
+                      {/* <div
                         className={`absolute top-5 left-1/2 w-[75%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 ease-out ${side === "right" ? "ml-2" : "-ml-2"
                           } ${!project.wip ? "group-hover:scale-[1.03]" : ""}`}
                       >
@@ -260,7 +268,7 @@ export default function Work() {
                             }
                           />
                         </div>
-                      </div>
+                      </div> */}
 
                       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-[#0e0e11] to-transparent" />
                     </div>
