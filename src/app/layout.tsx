@@ -17,9 +17,8 @@ const geistMono = Geist_Mono({
 
 const SITE_URL = "https://asterdev.vercel.app";
 const SITE_TITLE = "Aster Dev — Supratim Chakraborty | GPU Kernels & ML Systems";
-const SITE_DESCRIPTION =
-  "Supratim Chakraborty (Aster Dev) - Wannabe Game Developer building CUDA kernels and ML systems from scratch. Deep-dives on performance and RL.";
-const OG_IMAGE_URL = "/og.jpg";
+const SITE_DESCRIPTION = "Supratim Chakraborty (Aster Dev) - Wannabe Game Developer building CUDA kernels and ML systems from scratch. Deep-dives on performance and RL.";
+const OG_IMAGE_URL = "/og.png";
 
 export const viewport: Viewport = {
   themeColor: "#0d0d0d",
@@ -45,7 +44,7 @@ export const metadata: Metadata = {
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
-  openGraph: {
+openGraph: {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
@@ -57,13 +56,14 @@ export const metadata: Metadata = {
         url: OG_IMAGE_URL,
         width: 1200,
         height: 630,
+        type: "image/png",
         alt: "Aster Dev — Supratim Chakraborty Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    site: "@aster_dev_", // swap if your X handle differs
+    site: "@aster_dev_",
     creator: "@aster_dev_",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
