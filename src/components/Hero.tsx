@@ -191,15 +191,17 @@ export default function Hero({ visitorCount }: { visitorCount?: React.ReactNode 
         </div>
 
         {/* CTAs */}
+        {/* CTAs */}
         <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center">
           <Tooltip>
-            <TooltipTrigger>
+            <TooltipTrigger asChild>
               <button
+                type="button"
                 className="group relative w-full rounded-xl border border-dashed border-white/30 bg-gradient-to-b from-[#f0652f] to-[#d44d1d] px-6 py-3 text-sm font-medium text-white transition-all duration-300 hover:scale-[1.02] hover:border-white/60 hover:shadow-[0_0_20px_rgba(240,101,47,0.4)] active:scale-[0.95] sm:w-auto"
                 onClick={() => window.open("/resume.pdf", "_blank")}
               >
                 <span className="flex items-center justify-center gap-2">
-                  <FaEye className="text-lg transition-transform size-3" />
+                  <FaEye className="size-3 text-lg transition-transform" />
                   View Resume
                 </span>
               </button>
@@ -210,19 +212,24 @@ export default function Hero({ visitorCount }: { visitorCount?: React.ReactNode 
               </p>
             </TooltipContent>
           </Tooltip>
+
           <span className="hidden text-sm text-white/40 sm:inline">or</span>
+
           <Tooltip>
-            <TooltipTrigger>
+            <TooltipTrigger asChild>
               <button
+                type="button"
                 className="w-full rounded-lg border border-dashed border-white/10 bg-white/[0.03] px-6 py-3 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/[0.06] sm:w-auto"
-                onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+                onClick={() =>
+                  document.getElementById("work")?.scrollIntoView({ behavior: "smooth", block: "start" })
+                }
               >
                 <span className="flex items-center justify-center gap-2">See Projects</span>
               </button>
             </TooltipTrigger>
             <TooltipContent side="right">
               <p className="flex items-center justify-center gap-1.5 transition-all">
-                They're pretty cool ;)
+                They&apos;re pretty cool ;)
               </p>
             </TooltipContent>
           </Tooltip>

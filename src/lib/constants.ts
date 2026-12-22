@@ -1,19 +1,24 @@
-interface Project {
+export interface Project {
   id: number;
+  slug: string;
   title: string;
   subtitle: string;
   description: string;
   landing: string;
+  youtubeUrl?: string;
+  problem?: string;
+  solution?: string;
+  architecture?: string[];
   tech: string[];
   category: "Full-Stack" | "ML & DL" | "AI Agent" | "LLM";
   sourceUrl?: string;
-  liveUrl: string;
+  liveUrl?: string;
   completedAt?: string; // "yyyy-mm"
-  wip?:boolean;
-  wipHint?:string;
+  wip?: boolean;
+  wipHint?: string;
   colors: string[];
   landingSide?: "left" | "right";
-}1
+}
 
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
@@ -25,14 +30,18 @@ export function formatCompletedAt(value: string) {
 export const PROJECTS: Project[] = [
   {
   		id: 0,
+  		slug: 'matmul-pp',
   		title: 'MatMul++',
   		subtitle: "Optimizing MatMul to near-SOTA from scratch",
       description: 'A step-by-step optimization of matrix multiplication on a T4 GPU to match SOTA performance',
+      problem: "The problem",
+      solution: "The solution",
+      architecture: ["The architecture", "is cooked"],
   		landing: '/landings/matmulpp.png',
   		tech: ['CUDA', 'A100'],
   		category: 'LLM',
   		sourceUrl: 'https://github.com/ItzSupra13/sgemm',
-  		liveUrl: 'https://asterdev.vercel.app/blog/gemm-optimization',
+  		liveUrl: 'https://asterdev.vercel.app/blogs/gemm-optimization',
       colors: ["#059669", "#f0fdf4", "#86efac", "#22c55e"],
       completedAt: "2026-02"
   },
@@ -142,6 +151,10 @@ export const PROJECTS: Project[] = [
   // 		liveUrl: 'https://gitgud.com',
   // 	},
 ];
+
+export function getProjectBySlug(slug: string) {
+  return PROJECTS.find((project) => project.slug === slug);
+}
 
 export const CompanyLogoData = [
   {

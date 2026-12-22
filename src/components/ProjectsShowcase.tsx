@@ -4,6 +4,7 @@ import type { CSSProperties } from "react";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRightIcon } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
@@ -78,14 +79,11 @@ export function ProjectsShowcase() {
 }
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
+  const router = useRouter();
   const accent = project.colors[3] ?? "#60a5fa";
   const isWip = Boolean(project.wip);
 
-  const openLive = () => {
-    if (!isWip && project.liveUrl) {
-      window.open(project.liveUrl, "_blank", "noopener,noreferrer");
-    }
-  };
+  const openProject = () => router.push(`/projects/${project.slug}`);
 
   return (
     <motion.div
@@ -99,11 +97,11 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       <div
         role={isWip ? undefined : "link"}
         tabIndex={isWip ? undefined : 0}
-        onClick={openLive}
+        onClick={isWip ? undefined : openProject}
         onKeyDown={(event) => {
           if (!isWip && (event.key === "Enter" || event.key === " ")) {
             event.preventDefault();
-            openLive();
+            openProject();
           }
         }}
         style={{ "--accent": accent } as CSSProperties}

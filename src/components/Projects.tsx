@@ -79,7 +79,7 @@ export default function Work() {
                   transition={{ duration: 0.3, delay: showAll ? i * 0.05 : 0 }}
                 >
                   <div
-                    onClick={() => !project.wip && window.open(project.liveUrl, "_blank")}
+                    onClick={() => !project.wip && project.liveUrl && window.open(project.liveUrl, "_blank", "noopener,noreferrer")}
                     style={{ "--accent": accent } as React.CSSProperties}
                     className={`group relative max-w-[800px] overflow-hidden rounded-2xl border border-dashed transition-all duration-300 md:min-h-[125px] md:border-dashed md:bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_60%,#141418_100%)] ${project.wip
                         ? "cursor-default border-white/10 md:border-white/15"
