@@ -9,7 +9,7 @@ export default function Experience() {
         {/* Timeline Container */}
         <div className="relative">
           {/* Vertical Line */}
-          <div className="absolute top-8 left-3 h-[105%] md:h-full -translate-x-[0.7px] border-l border-dashed border-white/20" />
+          <div className="absolute top-8 left-3 h-full -translate-x-[0.7px] border-l border-dashed border-white/20" />
 
           <div className="space-y-6">
             {/* Item */}

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { MdMarkEmailRead } from "react-icons/md";
 import { toast } from "sonner";
+import { FaArrowRight } from "react-icons/fa6";
 
 const topics = ["Collaboration", "Freelance", "Feedback", "Other"] as const;
 
@@ -45,7 +46,7 @@ export default function Contact() {
     "w-full rounded-xl border border-dashed bg-white/[0.02] px-4 py-2.5 text-sm text-white/85 placeholder:text-white/20 outline-none transition-all focus:bg-white/[0.04] focus:border-white/20";
 
   return (
-    <section className="">
+    <section className="my-3">
       <div className="grid gap-x-10 gap-y-6 md:grid-cols-[125px_1fr]">
         {/* Section Label */}
         <p className="text-lg font-medium text-white/60 md:pr-4 md:text-right">Get in Touch</p>
@@ -141,19 +142,9 @@ export default function Contact() {
                 </p>
                 <button
                   onClick={handleSubmit}
-                  className="flexshrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-dashed border-white/20 bg-gradient-to-b from-[#f0652f] to-[#d44d1d] px-5 py-2.5 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:border-white/40 hover:shadow-[0_0_18px_rgba(240,101,47,0.35)] active:scale-[0.97] sm:w-auto"
+                  className="flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-dashed border-white/20 bg-gradient-to-b from-[#f0652f] to-[#d44d1d] px-5 py-2.5 text-sm font-medium text-white transition-all duration-200 hover:scale-[1.02] hover:border-white/40 hover:shadow-[0_0_18px_rgba(240,101,47,0.35)] active:scale-[0.97] sm:w-auto"
                 >
-                  Send message
-                  <svg
-                    width="14"
-                    height="14"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                  >
-                    <path d="M2 8h12M9 3l5 5-5 5" />
-                  </svg>
+                  Send message <FaArrowRight/>
                 </button>
               </div>
             </div>

@@ -29,14 +29,6 @@ function getLogo(tech: string) {
   );
 }
 
-function getHostname(url: string) {
-  try {
-    return new URL(url).hostname.replace(/^www\./, "");
-  } catch {
-    return "localhost";
-  }
-}
-
 export function ProjectsShowcase() {
   const [activeTab, setActiveTab] = useState<Tab>("All");
 
@@ -47,50 +39,21 @@ export function ProjectsShowcase() {
 
   return (
     <>
-      <GridSection showHashes showPattern showCrosshairs>
+      <GridSection showHashes>
         <Link
           href="/"
-          className="mb-6 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"
+          className="mb-10 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"
         >
-          ← cd ~
+          ↩︎ cd ~
         </Link>
 
-        <div className="flex flex-col items-center text-center">
+        <div className="mb-4 flex flex-col items-center text-center">
           <h1 className="text-4xl font-medium tracking-tighter text-white sm:text-5xl">
-            <Highlighter action="underline" color="#50505d" strokeWidth={4} paddingX={4} paddingY={6} >
+            <Highlighter action="underline" color="#a78bfa" strokeWidth={4} paddingX={4} paddingY={2} iterations={1} >
               <span className="relative z-10 font-[550]">projects.</span> 
             </Highlighter>
           </h1>
-          <p className="mt-5 text-sm text-white tracking-wider">all "experiments".</p>
-        </div>
-
-        <div className="mt-6 border-t border-dashed border-white/10 pt-6 -mb-1">
-          <div className="flex flex-wrap items-center justify-center gap-2.5">
-            {TABS.map((tab) => {
-              const count =
-                tab === "All"
-                  ? PROJECTS.length
-                  : PROJECTS.filter((project) => project.category === tab).length;
-              const isActive = activeTab === tab;
-
-              return (
-                <Badge
-                  key={tab}
-                  onClick={() => setActiveTab(tab)}
-                  className={`cursor-pointer gap-1.5 border border-dashed px-3 py-1 transition-all duration-200 ${
-                    isActive
-                      ? "border-white bg-white text-black"
-                      : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
-                  }`}
-                >
-                  <span>{tab}</span>
-                  <span className="font-mono text-[10px] opacity-60">
-                    {String(count).padStart(2, "0")}
-                  </span>
-                </Badge>
-              );
-            })}
-          </div>
+          <p className="mt-6 text-[13px] font-sans text-white font-semibold tracking-wider italic">all "experiments".</p>
         </div>
       </GridSection>
 
@@ -124,7 +87,6 @@ export function ProjectsShowcase() {
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   const accent = project.colors[3] ?? "#60a5fa";
   const isWip = Boolean(project.wip);
-  const hostname = getHostname(project.liveUrl);
 
   const openLive = () => {
     if (!isWip && project.liveUrl) {
@@ -173,7 +135,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
         {/* Framed preview */}
         <div className="relative z-10 p-3 pb-0">
-          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-dashed border-white/10">
+          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg">
             {/* Backdrop */}
             <div className="absolute inset-0">
               <GradientASCII
@@ -189,7 +151,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 softness={0.5}
                 scale={1}
                 flow={0.5}
-                speed={20}
+                speed={10}
                 gradientOpacity={0.9}
                 grain={0.08}
                 variation={0}
@@ -198,7 +160,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 clickEffect="wave"
                 intro
                 lightMode={false}
-                className="rounded-t-xl"
+                className="rounded-t-lg"
                 dpr={1}
                 style={{}}
               />

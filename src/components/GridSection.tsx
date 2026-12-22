@@ -57,7 +57,7 @@ export function GridSection({
       )}
 
       {/* Content Container */}
-      <div className={`relative z-10 mx-auto max-w-[900px] ${Hero?"":"py-8"} px-6 sm:px-8 lg:px-10`}>{children}</div>
+      <div className={`relative z-10 mx-auto max-w-[888px] ${Hero?"":"py-8"} px-6 sm:px-8 lg:px-10`}>{children}</div>
     </div>
   );
 }

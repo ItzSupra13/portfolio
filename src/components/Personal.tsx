@@ -5,7 +5,7 @@ import { PostCard } from "@/components/PostCard";
 
 export default function Personal() {
   return (
-    <section className="">
+    <section className="my-2">
       <div className="grid md:grid-cols-[125px_1fr] gap-x-10 gap-y-6">
         <p className="text-lg text-white/60 font-medium md:pr-4 md:text-right">
           Personal

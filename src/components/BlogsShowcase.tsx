@@ -7,6 +7,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { BsClock } from "react-icons/bs";
 import { BrainCircuit, Cpu, Globe2, Scale } from "lucide-react";
+import { FaRegCalendarAlt } from "react-icons/fa";
 import { GridSection } from "@/components/GridSection";
 import { Highlighter } from "@/components/ui/highlighter";
 import { Badge } from "@/components/ui/badge";
@@ -103,18 +104,18 @@ export function BlogsShowcase() {
       <GridSection showHashes showPattern showCrosshairs>
         <Link
           href="/"
-          className="mb-6 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"
+          className="mb-12 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"
         >
-          ← cd ~
+          ↩︎ cd ~
         </Link>
 
-        <div className="flex flex-col items-center text-center">
+        <div className="mb-6 flex flex-col items-center text-center">
           <h1 className="text-4xl font-medium tracking-tighter text-white sm:text-5xl">
-            <Highlighter action="underline" color="#50505d" strokeWidth={4} paddingX={4} paddingY={6}>
+            <Highlighter action="underline" color="#a78bfa" strokeWidth={4} paddingX={4} paddingY={5} iterations={1}>
               <span className="relative z-10 font-[550]">blogs.</span>
             </Highlighter>
           </h1>
-          <p className="mt-5 text-sm text-white font-semibold tracking-wider">all "notes".</p>
+          <p className="mt-6 text-[13px] font-sans text-white font-semibold tracking-wide italic">a glimpse of my thought process.</p>
         </div>
       </GridSection>
 
@@ -183,7 +184,7 @@ function WritingCard({ item }: { item: WritingItem }) {
             softness={0.5}
             scale={1}
             flow={0.5}
-            speed={20}
+            speed={10}
             gradientOpacity={0.9}
             grain={0.08}
             variation={0}
@@ -220,11 +221,14 @@ function WritingCard({ item }: { item: WritingItem }) {
 
       <div className="relative z-10 flex flex-1 flex-col p-4">
         <div
-          className={`flex items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-white/35 transition-colors ${
+          className={`flex items-center gap-2 font-mono text-[10px] tracking-wider text-white/35 transition-colors ${
             isWip ? "" : "group-hover:text-[var(--blog-accent)]"
           }`}
         >
-          <span>{item.date}</span>
+          <span className="inline-flex items-center gap-1">
+            <FaRegCalendarAlt className="size-3 shrink-0 text-white/20" />
+            {item.date}
+          </span>
           <span>·</span>
           <span className="inline-flex items-center gap-1">
             <BsClock className="size-3 shrink-0" />
