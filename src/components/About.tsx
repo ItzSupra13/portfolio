@@ -7,7 +7,7 @@ export default function About() {
       <div className="grid md:grid-cols-[125px_1fr] gap-x-10 gap-y-4">
         <p className="text-lg text-muted-foreground font-medium md:pr-4 md:text-right">About</p>
 
-        <div className="max-w-2xl space-y-4 text-lg tracking-tight text-muted-foreground leading-relaxed pr-2 lg:pr-6.5">
+        <div className="max-w-2xl space-y-4 text-lg tracking-tight text-muted-foreground leading-relaxed">
           <p>
             I&apos;m <span className="text-white">Supratim Chakraborty</span> aka {"  "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">

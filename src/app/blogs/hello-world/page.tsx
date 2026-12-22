@@ -33,9 +33,9 @@ export default function BlogPage() {
       <div className="mx-auto max-w-3xl px-6 py-16">
         <Link
           href="/"
-          className="text-sm text-white/40 hover:text-white/70 transition-colors flex items-center gap-2 mb-10"
+          className="text-sm text-white/40 hover:text-white inline-flex items-center gap-2 mb-10"
         >
-          ↩︎{"⠀"}BACK
+          ↩︎{"⠀"}cd ~
         </Link>
 
         <div className="flex items-center justify-between text-sm text-white/40 mb-6">

@@ -53,7 +53,7 @@ export function ProjectsShowcase() {
               <span className="relative z-10 font-[550]">projects.</span> 
             </Highlighter>
           </h1>
-          <p className="mt-6 text-[13px] font-sans text-white font-semibold tracking-wider italic">all "experiments".</p>
+          <p className="mt-6 text-[13px] font-sans text-white font-semibold tracking-wider italic">breakdowns of all my "experiments".</p>
         </div>
       </GridSection>
 

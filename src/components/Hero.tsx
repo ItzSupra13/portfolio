@@ -17,7 +17,7 @@ import Link from "next/link";
 import { MdMarkEmailRead } from "react-icons/md";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Kbd } from "./ui/kbd";
-import { Ascii } from "ascii.rest/react";
+import { AsciiBackdrop } from "@/components/AsciiBackdrop";
 import { earthrise } from "ascii.rest/pieces";
 import { FaRss } from "react-icons/fa6";
 
@@ -74,24 +74,7 @@ export default function Hero({ visitorCount }: { visitorCount?: React.ReactNode 
   return (
     <section className="relative pt-6 pb-8 text-center">
       {/* ── ASCII BACKGROUND ── */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute top-0 left-1/2 z-0 h-full w-[900px] max-w-[calc(100vw-48px)] -translate-x-1/2 overflow-hidden opacity-30 [container-type:size]"
-        style={{
-          maskImage: "radial-gradient(ellipse at center, black 40%, transparent 75%)",
-          WebkitMaskImage: "radial-gradient(ellipse at center, black 40%, transparent 85%)",
-        }}
-      >
-        <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 [&>*]:!h-full [&>*]:!w-full"
-          style={{
-            aspectRatio: "2 / 1",
-            width: "max(100cqw, 200cqh)", // 200cqh = 2 × container height, so it always covers
-          }}
-        >
-          <Ascii piece={earthrise} />
-        </div>
-      </div>
+      <AsciiBackdrop piece={earthrise} />
 
       <div className="relative z-10 flex flex-col items-center">
         {/* Greeting */}

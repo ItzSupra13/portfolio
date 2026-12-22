@@ -1,7 +1,5 @@
-"use client";
-
+"use client"
 import type { ComponentType, CSSProperties } from "react";
-import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
@@ -10,7 +8,6 @@ import { BrainCircuit, Cpu, Globe2, Scale } from "lucide-react";
 import { FaRegCalendarAlt } from "react-icons/fa";
 import { GridSection } from "@/components/GridSection";
 import { Highlighter } from "@/components/ui/highlighter";
-import { Badge } from "@/components/ui/badge";
 import GradientASCII from "@/components/web/GradientASCII";
 
 type Status = "completed" | "in progress";
@@ -101,7 +98,11 @@ function WritingPreviewVisual({ preview }: { preview: WritingPreview }) {
 export function BlogsShowcase() {
   return (
     <>
-      <GridSection showHashes showPattern showCrosshairs>
+      <GridSection
+        showHashes
+        showPattern
+        showCrosshairs
+      >
         <Link
           href="/"
           className="mb-12 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"

@@ -1,8 +1,12 @@
 import React from "react";
+import type { MountOptions, Piece, PieceName } from "ascii.rest/react";
+import { AsciiBackdrop } from "@/components/AsciiBackdrop";
 
 interface GridSectionProps {
   children: React.ReactNode;
   showHashes?: boolean;
+  asciiPiece?: Piece | PieceName;
+  asciiOptions?: MountOptions;
   showCrosshairs?: boolean;
   showPattern?: boolean;
   Hero?: boolean;
@@ -15,6 +19,8 @@ interface GridSectionProps {
 export function GridSection({
   children,
   showHashes = false,
+  asciiPiece,
+  asciiOptions,
   showCrosshairs = false,
   showPattern = false,
   topBorder = true,
@@ -31,6 +37,8 @@ export function GridSection({
 
   return (
     <div className={`relative -mt-px ${showPattern ? "bg-grid-pattern" : ""} ${className}`}>
+      {asciiPiece && <AsciiBackdrop piece={asciiPiece} options={asciiOptions} />}
+
       {/* Left Side: Border always there, hash background toggles */}
       <div
         className={`pointer-events-none absolute top-0 bottom-0 left-0 z-50 border-r border-white/10 ${displayClass} ${showHashes ? "hash-zone-l" : ""}`}
@@ -57,7 +65,7 @@ export function GridSection({
       )}
 
       {/* Content Container */}
-      <div className={`relative z-10 mx-auto max-w-[888px] ${Hero?"":"py-8"} px-6 sm:px-8 lg:px-10`}>{children}</div>
+      <div className={`relative z-10 mx-auto max-w-[880px] ${Hero?"":"py-8"} px-6 sm:px-8 lg:px-10`}>{children}</div>
     </div>
   );
 }

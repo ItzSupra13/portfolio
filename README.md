@@ -2,7 +2,7 @@
 - make Send "message" only visible on laptop view
 - add doom to be playable without leaving my site
 - add a smooth popup card on writing when hovering
-- and /blog page with nice style and the /blogs page as well like https://utkarshxdev.vercel.app/projects (change <- cd and underline colors)
+- and /blog page with nice style and the /blogs page as well like https://utkarshxdev.vercel.app/projects 
 - add yt video feature from: https://mrityunjay.site
 - add kohsa
 - maybe add a sponsors section maybe
