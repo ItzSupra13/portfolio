@@ -13,7 +13,7 @@ interface Project {
   wipHint?:string;
   colors: string[];
   landingSide?: "left" | "right";
-}
+}1
 
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 

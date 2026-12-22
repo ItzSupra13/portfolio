@@ -231,11 +231,11 @@ export default function Work() {
                       
                       {/* Shift up */}
                       <div
-                        className={`absolute top-5 left-1/2 w-[75%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1 ${
+                        className={`absolute -bottom-1 left-1/2 w-[86%] overflow-hidden -translate-x-30 rounded-t-xl border border-b-0 border-white/10 shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1.5 ${
                           side === "right" ? "ml-2" : "-ml-2"
                         }`}
                       >
-                        <div className="relative aspect-[16/10] w-full">
+                        <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0a0a0c]">
                           <Image
                             src={project.landing}
                             alt={project.title}
@@ -278,15 +278,6 @@ export default function Work() {
                       className={`relative z-20 flex flex-col justify-center px-5 pt-4 pb-5 md:w-[55%] md:px-6 md:py-6 ${side === "left" ? "md:ml-auto" : ""
                         } ${project.wip ? "select-none" : ""}`}
                     >
-                      {/* Finished date */}
-                      {project.completedAt && !project.wip && (
-                        <p className="mb-1.5 font-mono text-[10px] uppercase tracking-wider text-white/35">
-                          Finished ·{" "}
-                          <time dateTime={project.completedAt}>
-                            {formatCompletedAt(project.completedAt)}
-                          </time>
-                        </p>
-                      )}
 
                       {/* Title row */}
                       <div

@@ -10,7 +10,7 @@ export function AsciiBackdrop({
   return (
     <div
       aria-hidden
-      className="pointer-events-none absolute top-0 left-1/2 z-0 h-full w-[900px] max-w-[calc(100vw-48px)] -translate-x-1/2 overflow-hidden opacity-30 [container-type:size]"
+      className="pointer-events-none absolute top-0 left-1/2 z-0 h-full w-[900px] max-w-[calc(100vw-48px)] -translate-x-1/2 overflow-hidden opacity-25 [container-type:size]"
       style={{
         maskImage: "radial-gradient(ellipse at center, black 40%, transparent 75%)",
         WebkitMaskImage: "radial-gradient(ellipse at center, black 40%, transparent 85%)",

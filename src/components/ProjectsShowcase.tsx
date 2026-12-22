@@ -30,19 +30,12 @@ function getLogo(tech: string) {
 }
 
 export function ProjectsShowcase() {
-  const [activeTab, setActiveTab] = useState<Tab>("All");
-
-  const filteredProjects =
-    activeTab === "All"
-      ? PROJECTS
-      : PROJECTS.filter((project) => project.category === activeTab);
-
   return (
     <>
-      <GridSection showHashes>
+      <GridSection showHashes hideOnMobile>
         <Link
           href="/"
-          className="mb-10 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white"
+          className="mb-10 inline-flex font-mono text-xs text-white/40 transition-colors hover:text-white ml-2"
         >
           ↩︎ cd ~
         </Link>
@@ -60,13 +53,13 @@ export function ProjectsShowcase() {
       <GridSection showHashes showCrosshairs topBorder={false} hideOnMobile>
         <motion.div layout className="grid grid-cols-1 gap-6 md:grid-cols-2">
           <AnimatePresence mode="popLayout">
-            {filteredProjects.map((project, index) => (
+            {PROJECTS.map((project, index) => (
               <ProjectCard key={project.id} project={project} index={index} />
             ))}
           </AnimatePresence>
         </motion.div>
 
-        {filteredProjects.length === 0 && (
+        {PROJECTS.length === 0 && (
           <div className="rounded-2xl border border-dashed border-white/10 px-6 py-16 text-center">
             <p className="text-sm text-white/50">Nothing built in this category yet.</p>
           </div>

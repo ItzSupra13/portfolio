@@ -36,13 +36,9 @@ export const metadata: Metadata = {
     types: { "application/rss+xml": "/feed" },
   },
   icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-    ],
-    apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
-    ],
+    icon: [{ url: "/AsterDev.png", type: "image/png" }],
+    shortcut: "/AsterDev.png",
+    apple: [{ url: "/AsterDev.png", type: "image/png" }],
   },
 openGraph: {
     title: SITE_TITLE,
