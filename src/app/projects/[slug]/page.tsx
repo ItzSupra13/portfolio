@@ -117,18 +117,21 @@ export default async function ProjectPage({ params }: PageProps) {
         >
           ← all projects
         </Link>
-        {project.completedAt && (
-          <span
-            className="absolute mr-3 top-5 z-20 inline-flex items-center rounded-lg border border-dashed border-white/15 bg-[#0d0d0d]/70 px-2.5 py-1 font-mono text-[11px] text-white/75 backdrop-blur-md"
-            style={{ right: "calc(max(24px, calc(50% - 450px)) + 12px)" }}
-          >
-            <time
-              dateTime={project.completedAt}
-            >
-              {formatCompletedAt(project.completedAt)}
-            </time>
+        <div
+          className="absolute mr-3 top-5 z-20 flex items-center gap-2"
+          style={{ right: "calc(max(24px, calc(50% - 450px)) + 12px)" }}
+        >
+          <span className="inline-flex items-center rounded-lg border border-dashed border-white/15 bg-[#0d0d0d]/70 px-2.5 py-1 font-mono text-[11px] text-white/75 backdrop-blur-md">
+            / {project.category.toLowerCase()}
           </span>
-        )}
+          {project.completedAt && (
+            <span className="inline-flex items-center rounded-lg border border-dashed border-white/15 bg-[#0d0d0d]/70 px-2.5 py-1 font-mono text-[11px] text-white/75 backdrop-blur-md">
+              <time dateTime={project.completedAt}>
+                {formatCompletedAt(project.completedAt)}
+              </time>
+            </span>
+          )}
+        </div>
 
         <GridSection showHashes topBorder={false} className="relative z-10">
           <div

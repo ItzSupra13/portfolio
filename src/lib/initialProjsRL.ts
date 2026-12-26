@@ -104,7 +104,17 @@ export const INITIAL_LEARNING_RESOURCES: LearningResource[] = [
     dateAdded: '2026-03-04',
     isFavorite: false
   },
-
+  {
+    id: 'res-lilian-rl',
+    title: 'Reinforcement Learning from Verifiable Rewards',
+    url: 'https://rlvrbook.com/',
+    category: 'blog',
+    authorOrSource: 'Kian Kyars',
+    notes: 'High-signal mathematical consolidation bridging MDPs, Bellman expectation/optimality equations, dynamic programming, MC/TD control, and modern deep RL algorithm families.',
+    tags: ['LilLog', 'Survey', 'Math Derivations', 'Foundations'],
+    dateAdded: '2026-03-04',
+    isFavorite: false
+  },
   // 2. Deep RL & Implementation Craft
   {
     id: 'res-spinning-up',

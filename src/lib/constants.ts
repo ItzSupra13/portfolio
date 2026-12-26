@@ -43,7 +43,22 @@ export const PROJECTS: Project[] = [
   		sourceUrl: 'https://github.com/ItzSupra13/sgemm',
   		liveUrl: 'https://asterdev.vercel.app/blogs/gemm-optimization',
       colors: ["#059669", "#f0fdf4", "#86efac", "#22c55e"],
-      completedAt: "2026-02"
+      completedAt: "2026-02",
+  },
+  {
+  		id: 1,
+  		slug: 'tinyNS',
+  		title: 'tinyNS',
+      subtitle: 'GPU-Accelerated 2D Navier-Stokes Solver',
+      description: 'A lightweight, CUDA-accelerated incompressible fluid solver implementing the SMAC algorithm on a staggered grid.',
+  		landing: '/landings/tinyNS.webp',
+      landingSide: 'left',
+  		tech: ['SIMPLE Alg', 'CUDA'],
+  		category: 'ML & DL',
+      wip: true,
+      wipHint: "OpenAI proved it, my library solves it.",
+  		sourceUrl: 'https://github.com/ItzSupra13/tinyNS',
+      colors: ["#0284c7", "#f0f9ff", "#7dd3fc", "#38bdf8"], 
   },
   // {
   //   id: 1,

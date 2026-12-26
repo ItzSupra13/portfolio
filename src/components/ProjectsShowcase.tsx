@@ -44,7 +44,7 @@ export function ProjectsShowcase() {
         <div className="mb-4 flex flex-col items-center text-center">
           <h1 className="text-4xl font-medium tracking-tighter text-white sm:text-5xl">
             <Highlighter action="underline" color="#a78bfa" strokeWidth={4} paddingX={4} paddingY={2} iterations={1} >
-              <span className="relative z-10 font-[550]">projects.</span> 
+              <span className="relative z-10 font-[550]">projects.</span>
             </Highlighter>
           </h1>
           <p className="mt-6 text-[13px] font-sans text-white font-semibold tracking-wider italic">breakdowns of all my "experiments".</p>
@@ -105,11 +105,10 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           }
         }}
         style={{ "--accent": accent } as CSSProperties}
-        className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-dashed bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_65%,#141418_100%)] transition-all duration-300 ${
-          isWip
+        className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-dashed bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_65%,#141418_100%)] transition-all duration-300 ${isWip
             ? "cursor-default border-white/10"
             : "cursor-pointer border-white/15 hover:border-[color-mix(in_srgb,var(--accent)_45%,transparent)] focus-visible:border-[color-mix(in_srgb,var(--accent)_45%,transparent)] focus-visible:outline-none"
-        }`}
+          }`}
       >
 
         {/* Bottom-edge accent holo glow (non-WIP) */}
@@ -177,13 +176,8 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                   src={project.landing}
                   alt={project.title}
                   fill
-                  sizes="(min-width: 768px) 420px, 86vw"
-                  className={``}
-                  style={
-                    isWip
-                      ? { filter: "blur(14px) grayscale(1) brightness(0.25)" }
-                      : undefined
-                  }
+                  className={`object-cover object-top ${project.wip ? "scale-105 blur-[5px]" : ""
+                    }`}
                 />
               </div>
             </div>
@@ -198,9 +192,8 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <div className="relative z-10 flex flex-1 flex-col justify-between p-5">
           <div>
             <div
-              className={`flex items-start justify-between gap-3 ${
-                isWip ? "pointer-events-none select-none" : ""
-              }`}
+              className={`flex items-start justify-between gap-3 ${isWip ? "pointer-events-none select-none" : ""
+                }`}
             >
               <div
                 className="min-w-0"

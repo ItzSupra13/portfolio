@@ -1,5 +1,6 @@
 import { Highlighter } from "./ui/highlighter";
 import Image from "next/image";
+import { Tooltip, TooltipTrigger, TooltipContent } from "./ui/tooltip";
 
 export default function About() {
   return (
@@ -11,7 +12,7 @@ export default function About() {
           <p>
             I&apos;m <span className="text-white">Supratim Chakraborty</span> aka {"  "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
-              <Image src="/AsterDev.png" alt="AsterDev Logo" height={20} width={20} className="select-none" draggable={false}/>
+              <Image src="/AsterDev.png" alt="AsterDev Logo" height={20} width={20} className="select-none" draggable={false} />
               <span className="text-[#EAE2FC] pb-0.5">Aster Dev</span>
             </span>
             {" "}
@@ -26,7 +27,7 @@ export default function About() {
                 draggable={false}
               />
               <span className="text-white text-base pb-0.5">Game Developer</span>
-            </span> 
+            </span>
             {" "}&amp; love building things{" "}
             <span className="inline-flex items-baseline gap-1 font-medium decoration-white/40">
               <span className="">from</span>&nbsp;{" "}
@@ -49,9 +50,18 @@ export default function About() {
           </p>
           <p>
             I{" "}
-            <span className="inline-flex items-baseline gap-1 font-medium text-white underline decoration-white/40 underline-offset-4">
-              despise coding without purpose
-            </span>
+            <Tooltip>
+              <TooltipTrigger>
+                <span className="inline-flex items-baseline gap-1 font-medium text-white underline decoration-white/40 underline-offset-4">
+                  despise coding without purpose
+                </span>
+              </TooltipTrigger>
+              <TooltipContent side="top">
+                <p className="flex gap-1 transition-all">
+                  even DSA {":("}
+                </p>
+              </TooltipContent>
+            </Tooltip>
             {" "}& build for only two reasons:{" "}
             <span className="inline-flex items-center gap-1.5 align-middle rounded-md bg-[#0d0d0d] px-2 py-1 border border-[#1f1f1f] shadow-[inset_0_1px_2px_rgba(255,255,255,0.05),inset_0_-1px_2px_rgba(0,0,0,0.6)]">
               <Image src="/flame.svg" alt="Genuine Flow State" height={20} width={20} className="select-none" draggable={false} />

@@ -47,8 +47,8 @@ export default function Work() {
                       setShowAll(false);
                     }}
                     className={`cursor-pointer border border-dashed transition-all duration-200 ${isActive
-                        ? "border-white bg-white text-black"
-                        : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
+                      ? "border-white bg-white text-black"
+                      : "border-white/20 bg-white/5 text-white/40 hover:bg-white/10 hover:text-white/70"
                       }`}
                   >
                     {tab}
@@ -82,8 +82,8 @@ export default function Work() {
                     onClick={() => !project.wip && project.liveUrl && window.open(project.liveUrl, "_blank", "noopener,noreferrer")}
                     style={{ "--accent": accent } as React.CSSProperties}
                     className={`group relative max-w-[800px] overflow-hidden rounded-2xl border border-dashed transition-all duration-300 md:min-h-[125px] md:border-dashed md:bg-[linear-gradient(135deg,#0e0e11_0%,#0e0e11_60%,#141418_100%)] ${project.wip
-                        ? "cursor-default border-white/10 md:border-white/15"
-                        : "cursor-pointer border-white/15 hover:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] active:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] md:border-white/20 md:hover:border-[color-mix(in_srgb,var(--accent)_45%,transparent)]"
+                      ? "cursor-default border-white/10 md:border-white/15"
+                      : "cursor-pointer border-white/15 hover:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] active:border-[color-mix(in_srgb,var(--accent)_55%,transparent)] md:border-white/20 md:hover:border-[color-mix(in_srgb,var(--accent)_45%,transparent)]"
                       }`}
                   >
                     {/* WIP — cold vignette tint (Desktop) */}
@@ -119,8 +119,8 @@ export default function Work() {
                       <div className="pointer-events-none absolute inset-0 z-10 hidden opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:block">
                         <div
                           className={`absolute bottom-0 h-36 w-112 translate-y-[30%] rounded-full blur-2xl ${side === "right"
-                              ? "left-12 translate-x-[-30%]"
-                              : "right-12 translate-x-[30%]"
+                            ? "left-12 translate-x-[-30%]"
+                            : "right-12 translate-x-[30%]"
                             }`}
                           style={{
                             background: `radial-gradient(circle at center, color-mix(in srgb, ${accent} 25%, transparent) 0%, color-mix(in srgb, ${accent} 12%, transparent) 15%, color-mix(in srgb, ${accent} 5%, transparent) 35%, transparent 55%)`,
@@ -160,10 +160,10 @@ export default function Work() {
                         />
                       </div>
 
-                      {project.wip && <div className="absolute inset-0 bg-[#0e0e11]/75" />}
+                      {/* {project.wip && <div className="absolute inset-0 bg-[#0e0e11]/75" />} */}
 
                       {/* Centered Screenshot */}
-                      <div className="absolute top-5 left-1/2 w-[78%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.85)]">
+                      <div className="absolute top-7 left-1/2 w-[84%] -translate-x-1/2 overflow-hidden rounded-t-lg shadow-[0_12px_40px_-8px_rgba(0,0,0,0.85)]">
                         <div className="relative aspect-[16/10] w-full">
                           <Image
                             src={project.landing}
@@ -172,7 +172,7 @@ export default function Work() {
                             className="object-cover object-top"
                             style={
                               project.wip
-                                ? { filter: "blur(14px) grayscale(1) brightness(0.25)" }
+                                ? { filter: "blur(14px)" }
                                 : {}
                             }
                           />
@@ -225,29 +225,25 @@ export default function Work() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0e0e11] via-[#0e0e11]/20 to-transparent" />
 
-                      {project.wip && <div className="absolute inset-0 bg-[#0e0e11]/75" />}
+                      {/* {project.wip && <div className="absolute inset-0 bg-[#0e0e11]/75" />} */}
 
                       {/* Screenshot */}
-                      
+
                       {/* Shift up */}
                       <div
-                        className={`absolute -bottom-1 left-1/2 w-[86%] overflow-hidden -translate-x-30 rounded-t-xl border border-b-0 border-white/10 shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1.5 ${
-                          side === "right" ? "ml-2" : "-ml-2"
-                        }`}
+                        className={`absolute bottom-1 left-1/2 w-[82%] overflow-hidden -translate-x-30 rounded-t-xl border border-b-0 border-white/10 shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:-translate-y-1 ${side === "right" ? "ml-2" : "-ml-2"
+                          }`}
                       >
                         <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0a0a0c]">
                           <Image
                             src={project.landing}
                             alt={project.title}
                             fill
-                            className="object-cover object-top"
-                            style={
-                              project.wip
-                                ? { filter: "blur(14px) grayscale(1) brightness(0.25)" }
-                                : {}
-                            }
+                            className={`object-cover object-top ${project.wip ? "scale-105 blur-[5px]" : ""
+                              }`}
                           />
                         </div>
+
                       </div>
 
                       {/* Scale */}

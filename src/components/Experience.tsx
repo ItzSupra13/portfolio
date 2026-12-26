@@ -33,10 +33,7 @@ export default function Experience() {
                 Co-Directed a <span className="text-zinc-200">5+ minute AI screenplay</span> for the
                 Global AI Film Awards. Orchestrated the full production pipeline from
                 <span className="text-zinc-200"> character consistency</span> and landscape
-                architecture to sound design. Leveraged{" "}
-                <span className="text-zinc-200">Google Veo</span> with advanced anti-vision
-                prompting to ensure professional-grade cinematic fidelity and temporal stability for
-                my Client.
+                architecture to sound design.
               </p>
             </div>
 
